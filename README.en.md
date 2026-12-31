@@ -2,10 +2,10 @@
 
 Droidmony needs a Huawei firmware package (`update_full_base.zip`) to create a container. This repository lists HarmonyOS NEXT firmware links by device model, with version, size and source, so you can copy one straight into Droidmony.
 
-The firmware files are not stored here; only links and metadata.
+The firmware files are not stored here; only links and metadata. Each link was only checked with HTTP Range, not downloaded in full — see [Disclaimer](#disclaimer).
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](LICENSE)
-[![links](https://img.shields.io/badge/links-66%20verified-brightgreen.svg)](firmware.json)
+[![links](https://img.shields.io/badge/links-66%20range--checked-brightgreen.svg)](firmware.json)
 [![for Droidmony](https://img.shields.io/badge/for-Droidmony-purple.svg)](https://github.com/NarYuki/Droidmony)
 
 ## Contents
@@ -17,6 +17,7 @@ The firmware files are not stored here; only links and metadata.
 - [Collecting a link](#collecting-a-link)
 - [Submitting a link](#submitting-a-link)
 - [Sources and credits](#sources-and-credits)
+- [Disclaimer](#disclaimer)
 - [License](#license)
 
 ## Models
@@ -183,6 +184,12 @@ After you submit, GitHub Actions runs `scripts/verify_issue.py`, checks every li
 | [hu60.cn](https://hu60.cn/q.php/bbs.forum.209.html) | 12 | firmware threads posted by 老虎会游泳 on the 虎绿林 forum, checked thread by thread |
 
 A link can appear in more than one source; all of them are kept in `source`, separated by `; ` (e.g. `NarYuki/Droidmony PR #134; hisweet.pro/rom.php?id=18`).
+
+## Disclaimer
+
+- This repo only indexes public direct links on Huawei's CDN. It does not host, mirror or crack firmware, and is not affiliated with Huawei or Droidmony.
+- Each link was only checked with HTTP Range: it returns 206, the package's `VERSION.mbn` / `packageinfo.mbn` can be read, `deviceModel` matches the model code, and the `filelist.xml` in the same directory exists. Nothing was downloaded in full, `sha256` was not compared for every file, and no package was flashed on a real device. Whether a link still downloads, whether a package unpacks, whether it boots — not guaranteed.
+- Firmware is Huawei's. Flashing is at your own risk: data loss, bricked devices and voided warranties are on you. Back up first.
 
 ## License
 

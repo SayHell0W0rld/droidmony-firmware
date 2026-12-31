@@ -181,7 +181,8 @@ def firmware_table(rows, models, st):
     out = ['# 固件总表', '',
            f"{st['rows']} 条直链，{st['models']} 个机型："
            f"{st['base']} 个 `full_base`、{st['cust']} 个 `full_cust`、{st['preload']} 个 `full_preload`。", '',
-           '本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。', '']
+           '本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。', '',
+           '链接只做过 HTTP Range 校验（206 + 读包内版本信息），没有逐条完整下载，见 [README](README.md#免责声明)。', '']
     fams = {}
     for m in models.values():
         fams.setdefault(m['family'], []).append(m)
@@ -244,7 +245,7 @@ def main():
         if new is None:
             print('no markers in', name, file=sys.stderr)
             continue
-        new = re.sub(r'links-\d+%20verified', f"links-{st['rows']}%20verified", new)
+        new = re.sub(r'links-\d+%20range--checked', f"links-{st['rows']}%20range--checked", new)
         if new != text:
             open(path, 'w', encoding='utf-8', newline='\n').write(new)
             print('updated', name)

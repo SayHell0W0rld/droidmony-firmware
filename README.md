@@ -2,10 +2,10 @@
 
 Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。这个仓库把 HarmonyOS NEXT 的固件直链按机型整理出来，附上版本、大小和来源，方便直接复制到 Droidmony 里用。
 
-固件文件本身不在仓库里，只存链接和元数据。
+固件文件本身不在仓库里，只存链接和元数据。每条链接只做过 HTTP Range 校验，不是完整下载验证，见[免责声明](#免责声明)。
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](LICENSE)
-[![links](https://img.shields.io/badge/links-66%20verified-brightgreen.svg)](firmware.json)
+[![links](https://img.shields.io/badge/links-66%20range--checked-brightgreen.svg)](firmware.json)
 [![for Droidmony](https://img.shields.io/badge/for-Droidmony-purple.svg)](https://github.com/NarYuki/Droidmony)
 
 ## 目录
@@ -17,6 +17,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 - [采集步骤](#采集步骤)
 - [提交固件](#提交固件)
 - [来源与致谢](#来源与致谢)
+- [免责声明](#免责声明)
 - [License](#license)
 
 ## 机型
@@ -183,6 +184,12 @@ python scripts\verify.py --url "https://..."
 | [hu60.cn](https://hu60.cn/q.php/bbs.forum.209.html) | 12 | 虎绿林论坛用户 老虎会游泳 分享的固件帖，逐帖核对 |
 
 一条链接可能出现在几个来源里，`source` 字段会都记上，用 `; ` 隔开（例：`NarYuki/Droidmony PR #134; hisweet.pro/rom.php?id=18`）。
+
+## 免责声明
+
+- 这里只整理华为 CDN 上的公开直链，不托管、不镜像、不破解固件，和华为、Droidmony 都没有官方关系。
+- 每条链接只做过 HTTP Range 校验：能返回 206，能读出包里的 `VERSION.mbn` / `packageinfo.mbn`，`deviceModel` 与机型代码对得上，同目录的 `filelist.xml` 存在。没有逐条完整下载，没有逐个核对 `sha256`，也没有在真机上刷过。链接能不能下完、包能不能解、刷完能不能开机，都不保证。
+- 固件版权归华为。刷机有风险，数据丢失、设备变砖、保修失效之类后果自负；刷之前先备份。
 
 ## License
 

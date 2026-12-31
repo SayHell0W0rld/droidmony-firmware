@@ -4,6 +4,8 @@
 
 本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。
 
+链接只做过 HTTP Range 校验（206 + 读包内版本信息），没有逐条完整下载，见 [README](README.md#免责声明)。
+
 ## HarmonyOS 7.0
 
 ### Mate 90 Pro Max · CMM-AL00
