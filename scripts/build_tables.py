@@ -118,7 +118,7 @@ def load():
 def ordered_models(models):
     with_base = [m for m in models.values() if m['bases']]
     without = [m for m in models.values() if not m['bases']]
-    with_base.sort(key=lambda m: (-m['sort'][0], -m['sort'][1], -m['sort'][2], m['name'].lower(), m['code']))
+    with_base.sort(key=lambda m: (0 if m['name'] == 'OSTA O1 Pro' else 1, -m['sort'][0], -m['sort'][1], -m['sort'][2], m['name'].lower(), m['code']))
     without.sort(key=lambda m: (m['name'].lower(), m['code']))
     return with_base, without
 

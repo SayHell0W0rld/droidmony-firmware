@@ -462,7 +462,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
-| 7.0.0.136(SP6) | full_base | 16.8 GB | 酷安 · [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d6/v3/OFZCn9fAQQ-k4MamvNoATw/full/update_full_base.zip) |
+| 7.0.0.136(SP6) | full_base | 13.9 GB | 酷安 · [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d6/v3/OFZCn9fAQQ-k4MamvNoATw/full/update_full_base.zip) |
 | 7.0.0.132 | full_cust | 6.9 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_ACO-AL00_demo_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/db/v3/F8AWbV5OS2u3e_A3Kcw39A/full/update_full_cust_ACO-AL00_demo_cn.zip) |
 | 7.0.0.1 | full_preload | 1.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ACO-AL00_demo_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/af/v3/nQ-Z83U0SDa1-uafwaRBvw/full/update_full_preload_ACO-AL00_demo_cn_R4.zip) |
 

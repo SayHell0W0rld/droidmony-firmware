@@ -109,9 +109,14 @@ def check(row):
         model = re.search(r'deviceModel=([^\r\n]+)', pi)
         code = re.search(r'versionCode=([^\r\n]+)', pi)
         ver = info.get('VERSION.mbn', '')
-        ok = status == 206 and (not model or any(m in model.group(1).split(';') for m in row['model'].split(';')))
+        total = int(cr.rsplit('/', 1)[1]) if cr and '/' in cr else None
+        size_ok = not row.get('size') or total == row['size']
+        ok = (status == 206 and size_ok
+              and (not model or any(m in model.group(1).split(';') for m in row['model'].split(';'))))
         line = (f"{'OK  ' if ok else 'FAIL'} {row['model']} {row['version']} {status} {cr} "
                 f"ETag={etag} Expires={exp} {ver}")
+        if not size_ok:
+            line += f" SIZE {total} != {row['size']}"
         return ok, line
     except Exception as e:
         return False, f"ERR  {row['model']} {row['version']} {e}"

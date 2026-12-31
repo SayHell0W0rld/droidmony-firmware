@@ -1,5 +1,7 @@
 # Droidmony 固件直链
 
+[English](README.en.md) | 中文
+
 Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。这个仓库把 HarmonyOS NEXT 的固件直链按机型整理出来，附上版本、大小和来源，方便直接复制到 Droidmony 里用。
 
 固件文件本身不在仓库里，只存链接和元数据。每条链接只做过 HTTP Range 校验，不是完整下载验证，见[免责声明](#免责声明)。
@@ -11,8 +13,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 ## 目录
 
 - [机型](#机型)
-- [怎么用](#怎么用)
-- [数据文件](#数据文件)
+- [使用方法](#使用方法)
 - [链接格式](#链接格式)
 - [采集步骤](#采集步骤)
 - [提交固件](#提交固件)
@@ -25,6 +26,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 <!-- DEVICES:BEGIN -->
 | 机型 | 型号代码 | 版本 | 大小 | 来源 | 直链 |
 |:--|:--|:--|--:|:--|:--|
+| OSTA O1 Pro | `ACO-AL00` | 7.0.0.136(SP6) | 13.9 GB | 酷安 · [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d6/v3/OFZCn9fAQQ-k4MamvNoATw/full/update_full_base.zip) |
 | Mate 60 | `BRA-AL00` | 7.0.0.130(SP6) | 6.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/bb/v3/QOixWb_6S2GZDwBgZrEa3A/full/update_full_base.zip) |
 | Mate 60 Pro | `ALN-AL00;ALN-AL80;ALN-AL10;ALN-AL10P` | 7.0.0.130(SP6) | 6.8 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d5/v3/QY_D0WXLSpiSel1-Efo88Q/full/update_full_base.zip) |
 | Mate 70 | `CLS-AL00;CLS-AL30` | 7.0.0.130(SP6) | 7.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/18/v3/FP7BcNKIShuqpq-PiV61Zw/full/update_full_base.zip) |
@@ -84,7 +86,6 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 | nova 16 Ultra | `HIP-AL00` | 7.0.0.130(SP6) | 11.5 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/94/v3/2PyKiijCSsW7pfWl2B1qAQ/full/update_full_base.zip) |
 | nova Flip | `PSD-AL00` | 7.0.0.130(SP6) | 6.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/47/v3/mKicmrhwQl-Sm38BsGL-LA/full/update_full_base.zip) |
 | nova Flip S | `PSD-AL80` | 7.0.0.130(SP16) | 7.8 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/48/v3/U5nYcLB2Qzmhuy8Cbe0z-Q/full/update_full_base.zip) |
-| OSTA O1 Pro | `ACO-AL00` | 7.0.0.136(SP6) | 16.8 GB | 酷安 · [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d6/v3/OFZCn9fAQQ-k4MamvNoATw/full/update_full_base.zip) |
 | Pocket 2 | `LEM-AL00;LEM-AL10;LEM-AL60;LEM-AL00A`<br>`LEM-AL50;LEM-AL50A` | 7.0.0.130(SP6)<br>7.0.0.130(SP6) | 6.7 GB<br>7.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/8f/v3/jdc_RVg1TTq-Y7z8h_BgPg/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/dc/v3/wPPTD6UWQAyd4X76KF9LHg/full/update_full_base.zip) |
 | Pura 70 | `ADY-AL00`<br>`ADY-AL10`<br>`ADY-AL10` | 7.0.0.130(SP6)<br>7.0.0.130(SP6)<br>5.1.0.128(SP5) | 6.6 GB<br>6.6 GB<br>5.3 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[hmos2sweet](https://github.com/tsryzenstech/hmos2sweet/blob/main/lib/fetchfw_catalog.json) · [酷安 #66374986](https://coolapk.com/feed/66374986) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3f/v3/jtK0i-_GSv27ULtogKwAuQ/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c3/v3/IrJl9gH_TBypZ4kvMXOC7A/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c9/v3/fm2MH0XMR0m9EpxI0L2Zww/full/update_full_base.zip) |
 | Pura 70 Pro / Pro+ | `HBN-AL00;HBN-AL10;HBN-AL80`<br>`HBN-AL00;HBN-AL10;HBN-AL80`<br>`HBN-AL00;HBN-AL10;HBN-AL80`<br>`HBN-AL00;HBN-AL10;HBN-AL80` | 7.0.0.130(SP6)<br>7.0.0.130(SP6)<br>7.0.0.107(SP8)<br>6.0.0.107(SP2) | 6.7 GB<br>6.6 GB<br>6.6 GB<br>6.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[Droidmony Firmware.kt](https://github.com/NarYuki/Droidmony/blob/main/shared/src/jvmMain/kotlin/Firmware.kt)<br>[Droidmony Firmware.kt](https://github.com/NarYuki/Droidmony/blob/main/shared/src/jvmMain/kotlin/Firmware.kt) · [酷安 #75877568](https://coolapk.com/feed/75877568)<br>[hu60 #107054](https://hu60.cn/q.php/bbs.topic.107054.html) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1e/v3/aO2ruKz0SD6ZX5GXhU7okg/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/58/v3/i9vidU6KR1WWqSBqAhrgtw/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/6e/v3/v8JuxUb2TBejup8P2vgrrQ/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/n1kbIStWSjqJxClvUqL6vQ/full/update_full_base.zip) |
@@ -113,7 +114,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 400 条直链 · 80 个机型 · full_base 123 / full_cust 139 / full_preload 138
 <!-- STATS:END -->
 
-## 怎么用
+## 使用方法
 
 1. 在[机型](#机型)表里找到机型，复制 `update_full_base.zip` 的链接
 2. Droidmony → 新建容器 → 固件选 **使用其他网址** → 粘贴
@@ -124,47 +125,6 @@ Droidmony 只接受 `dbankcdn.com` / `dbankcdn.cn` / `hicloud.com` / `huawei.com
 Droidmony v0.2.0 内置的「从 HUAWEI 下载」只有 Pura 70 Pro+ 和 MateBook Pro 两个机型；Mate X7、MatePad Air 的 offer 还在 main 分支上，没发版。其他机型走这里的链接。
 
 手机能不能跑 Droidmony 看[主仓库](https://github.com/NarYuki/Droidmony)，这里只负责给固件地址。
-
-## 数据文件
-
-| 文件 | 内容 |
-|---|---|
-| [`firmware.json`](firmware.json) | 400 条，结构化 |
-| [`FIRMWARE_TABLE.md`](FIRMWARE_TABLE.md) | 全量表：按机型分节，含 cust / preload |
-| [`data/device_models.json`](data/device_models.json) | 79 个近期机型的代码 → 名称，采集目标清单（来自 FirmwareFetcher） |
-
-### 数据结构
-
-```json
-{
-  "brand": "huawei",
-  "model": "CMM-AL00",
-  "name": "Mate 90 Pro Max",
-  "version": "7.0.0.111(SP12)",
-  "package_type": "full_base",
-  "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip",
-  "source": "coolapk.com/feed/74628929",
-  "captured_at": "2026-12-31",
-  "expires_at": null,
-  "size": 15397490583,
-  "sha256": null,
-  "etag": "\"9ff7cc39f18005f6e9771357faec8e2e-147\"",
-  "verified_version": "CMM-LGRP3-CHN 207.0.0.111(SP12)"
-}
-```
-
-| 字段 | 说明 |
-|---|---|
-| `model` | 型号代码，多个用 `;` 隔开 |
-| `name` | 机型名 |
-| `version` | 系统版本；cust / preload 填的是包自己的版本 |
-| `package_type` | `full_base` / `full_cust` / `full_preload` |
-| `url` | 官方 CDN 直链 |
-| `source` | 来源，见[来源与致谢](#来源与致谢) |
-| `size` / `etag` | CDN 返回的大小和 ETag |
-| `verified_version` | 包内 `VERSION.mbn` 的原串 |
-| `captured_at` | 采集日期 |
-| `sha256` / `expires_at` | 还没填，留空 |
 
 ## 链接格式
 
@@ -190,7 +150,7 @@ https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/{xx}/v3/{toke
 
 需要：Windows、HiSuite（华为官网最新版）、`pip install frida-tools`、管理员 PowerShell。
 
-1. 起 HiSuite 抓包：
+1. 开启 HiSuite 抓包：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\hisuite_capture.ps1

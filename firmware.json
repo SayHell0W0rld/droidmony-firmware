@@ -970,7 +970,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 15397490583,
-    "sha256": null,
+    "sha256": "503d967041f05861c25fd02874db33ad4f60198d20cabc9d397c797c69b36c3f",
     "etag": "\"9ff7cc39f18005f6e9771357faec8e2e-147\"",
     "verified_version": "CMM-LGRP3-CHN 207.0.0.111(SP12)"
   },
@@ -1000,7 +1000,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 13053,
-    "sha256": null,
+    "sha256": "3a5390ef825456eb619e387b5cf4e77b8f47535841f8b2088964062e8d336279",
     "etag": "\"0a402b9dd020a235c6aeb4a1412f8e93\"",
     "verified_version": "CMM-AL00-CUST 207.0.0.111(C00)"
   },
@@ -1030,7 +1030,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 2123427463,
-    "sha256": null,
+    "sha256": "e4133ae73956e0a1ac348c192407decf91b84657b182f8f150450a7ee8b56efa",
     "etag": "\"18c0d69bd3d9aa16fd81f6c306234981-21\"",
     "verified_version": "CMM-AL00-PRELOAD 207.0.0.4(C00R6)"
   },
@@ -1347,7 +1347,7 @@
     "size": 13045,
     "sha256": "10bba9b5c059f2108074b56566b318bbeb6ef357ebbee644f9c0cf7174a4c2e7",
     "etag": "\"9c7d8053300a701760339fa31bef0878\"",
-    "verified_version": ""
+    "verified_version": "DEL-AL10-CUST 207.0.0.130(C00)"
   },
   {
     "brand": "huawei",
@@ -1375,9 +1375,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 1819527641,
-    "sha256": null,
+    "sha256": "3ae435203b5428de1a19f84d493a6f9e58d71b44bc95b301dc1da7f9e4d35c1d",
     "etag": "\"9d65f89191c3625b6be6ad61c65b57ca-18\"",
-    "verified_version": ""
+    "verified_version": "DEL-AL10-PRELOAD 207.0.0.5(C00R4)"
   },
   {
     "brand": "huawei",
@@ -1390,7 +1390,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 15435411737,
-    "sha256": null,
+    "sha256": "0cbd71c32eb7d9d7fcd15c81579b593524e5deef5eed161696a765020f9e20ec",
     "etag": "\"fdc019809f8cd810f6f08623a30ad2f8-148\"",
     "verified_version": "DEL-LGRP3-CHN 207.0.0.111(SP12)"
   },
@@ -1450,7 +1450,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 16242367047,
-    "sha256": null,
+    "sha256": "05fbd6a0a1e57d4609961019197816773a456d08e77aaa5643f8c30e4979b5ba",
     "etag": "\"835d88080ccb3bdc959c32f4dc18ef22-155\"",
     "verified_version": "SKY-LGRP1-CHN 207.0.0.130(SP13)"
   },
@@ -1480,7 +1480,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 13052,
-    "sha256": null,
+    "sha256": "4e3f20a7c7a8393bea3eedb2a70152d576769d6467c80ebb1b3b01cf6b79abf3",
     "etag": "\"689969015d1192025e9e7525c8f409c9\"",
     "verified_version": "SKY-AL00-CUST 207.0.0.130(C00)"
   },
@@ -1510,7 +1510,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 2045365582,
-    "sha256": null,
+    "sha256": "51b04c72251327db8e08ff2b234c7d8f75d33505f70f4e872ba0ea803f7b6b41",
     "etag": "\"5f9854220adaf915f8f7785773e041e8-20\"",
     "verified_version": "SKY-AL00-PRELOAD 207.0.0.2(C00R6)"
   },
@@ -1570,7 +1570,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 17936258590,
-    "sha256": null,
+    "sha256": "6b3cfb6b13a9b1793efbb5e6e4ae30c1fc492fc9ccc4a7f69b8ecfdc6ba219c9",
     "etag": "\"6a41f5ae66d21055dcb8b063c6cc3463-172\"",
     "verified_version": "LAP-LGRP1-CHN 207.0.0.130(SP10)"
   },
@@ -1585,7 +1585,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 529247484,
-    "sha256": null,
+    "sha256": "d8cdd9db45956304498cf203d9bea2050fed22eaebcc886144414262e405a3fc",
     "etag": "\"5da33a38f4ef4bb9d276c423dd36f38b-6\"",
     "verified_version": "LAP-AL10-CUST 207.0.0.131(C14)"
   },
@@ -1615,7 +1615,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 7433018507,
-    "sha256": null,
+    "sha256": "8d79e15ac20ec2931640314796aab929c8659dbc06dd1f233021f7b6f3f91553",
     "etag": "\"6e4cf9e79faefbd6e322e22543a56423-71\"",
     "verified_version": "GRL-LGRP1-CHN 207.0.0.111(SP12)"
   },
@@ -1645,7 +1645,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 16186,
-    "sha256": null,
+    "sha256": "30e84c4fa9336337b1e627db5d5ba2a73ef1bcc79fde8d3bf601d2a8bbd04284",
     "etag": "\"b5aaadc5de240c643fe97cdf99c8750d\"",
     "verified_version": "GRL-AL10D-CUST 207.0.0.111(C00)"
   },
@@ -1675,7 +1675,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 1152232620,
-    "sha256": null,
+    "sha256": "a0ef2f1881b9bcbf85b9f2519b3f0a369316e6f43f2c77635d583688f0d09ccd",
     "etag": "\"e7d250b4772be0a5b4202c10e6154282-11\"",
     "verified_version": "GRL-AL10D-PRELOAD 207.0.0.4(C00R5)"
   },
@@ -1840,7 +1840,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 15801375125,
-    "sha256": null,
+    "sha256": "6b70d6154f0f36ce53de334e68fa1fe2304758b39b10d75639d74800350d141a",
     "etag": "\"57fe9e502baabc47523da16763dc3b51-151\"",
     "verified_version": "SLM-LGRP1-CHN 207.0.0.130(SP9)"
   },
@@ -1900,7 +1900,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 12224470154,
-    "sha256": null,
+    "sha256": "7fdbe16d6e2b4761e3f9e7466cd87512370d1ec3bff46196df0247a304fe10b7",
     "etag": "\"371d3c95d5de932c5ff8311949d86696-117\"",
     "verified_version": "HAD-LGRP3-CHN 206.1.0.130(SP15)"
   },
@@ -1915,7 +1915,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 11960779168,
-    "sha256": null,
+    "sha256": "e8f1756c61534db153b88d0c6a981abdd66e65e327f38705def04d2e92489209",
     "etag": "\"2bfa1db4d5872cd3e84a1394fc18cf2f-115\"",
     "verified_version": "HAD-LGRP3-CHN 207.0.0.105(SP10)"
   },
@@ -1930,7 +1930,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 11786248211,
-    "sha256": null,
+    "sha256": "d7731b1222e2910cbe1aec36575bbb0326ebe71cc76d3a31f792102fa52cb33b",
     "etag": "\"82f74e033349ec928c405fb34bc821e2-113\"",
     "verified_version": "HAD-LGRP3-CHN 207.0.0.107(SP7)"
   },
@@ -1945,7 +1945,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 12445438051,
-    "sha256": null,
+    "sha256": "a9f3a713a455ebb9f8ed60018973acb1c0cc235ee414cac0f6ba95f37733cd7c",
     "etag": "\"d6b5b9c9a0645202dfc41dc817b2d596-119\"",
     "verified_version": "HAD-LGRP3-CHN 207.0.0.111(SP7)"
   },
@@ -1960,7 +1960,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 12623946262,
-    "sha256": null,
+    "sha256": "beb46e407899030ec0fed08e9bcf66802d664a916eace0971ad2368f9c638f86",
     "etag": "\"c4eba19e57f667a5dd6650e18046d72f-121\"",
     "verified_version": "HAD-LGRP3-CHN 207.0.0.130(SP9)"
   },
@@ -1990,7 +1990,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 14099,
-    "sha256": null,
+    "sha256": "aed76ccb0ec188bb7653d0f9289c26d3131b29dc4844217c0644d98db978152e",
     "etag": "\"69942fd0198acd470e6b55a4d5926934\"",
     "verified_version": "HAD-W24-CUST 206.1.0.100(C00)"
   },
@@ -2020,7 +2020,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 3720253876,
-    "sha256": null,
+    "sha256": "2c0097a95e42a586fd9cb0da7b3953ba8d02451ce3a5c5e4d5e7c2ed2df793be",
     "etag": "\"c3ed3594f6c75874b50b52c4e54b950e-36\"",
     "verified_version": "HAD-W24-PRELOAD 206.1.0.3(C00R13)"
   },
@@ -2682,7 +2682,7 @@
     "size": 13056,
     "sha256": "bd3151ad0f6a77cf3dea852070d3d3f4064810585cbcddb84f3506a5f1c48baf",
     "etag": "\"838410537c7756f8b85aab146fe698ff\"",
-    "verified_version": ""
+    "verified_version": "WKI-W10-CUST 207.0.0.130(C00)"
   },
   {
     "brand": "huawei",
@@ -2697,7 +2697,7 @@
     "size": 2389609402,
     "sha256": "414e09f2af2e9d7a8433c175f8b35b48158ebc713d38df8dd0731f511cba29da",
     "etag": "\"1da99b85c0feae99ffe5e85308326890-23\"",
-    "verified_version": ""
+    "verified_version": "WKI-W10-PRELOAD 207.0.0.5(C00R5)"
   },
   {
     "brand": "huawei",
@@ -2965,7 +2965,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 6981127405,
-    "sha256": null,
+    "sha256": "b067a740774a23ca972e2a892c100fe2b1fcdd730909aa97a641724dce5566cb",
     "etag": "\"7a7fd909e18c872c4811766a483f11ca-67\"",
     "verified_version": "XYAO-LGRP3-CHN 206.1.0.117(SP6)"
   },
@@ -2980,7 +2980,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 7013437095,
-    "sha256": null,
+    "sha256": "510c98002b3c226728b6eb6d0e7d46efc6dad741064768dbb1451c994cebce31",
     "etag": "\"b6425c415631b347239caecfa169411b-67\"",
     "verified_version": "XYAO-LGRP3-CHN 207.0.0.111(SP8)"
   },
@@ -3010,7 +3010,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 16452,
-    "sha256": null,
+    "sha256": "6475e9dc588bc213c356df67f823c57ac2d4adf7f5456d47dbf92638c3e86442",
     "etag": "\"2126accb853774004ed8a3ee46d85827\"",
     "verified_version": "XYAO-W00-CUST 206.1.0.115(C00)"
   },
@@ -3040,7 +3040,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 169154787,
-    "sha256": null,
+    "sha256": "da4065e32ac4b17140f096f2b8570478a65d07b7bad91477de214a30f277c6ae",
     "etag": "\"ebcebad0d34d2e9f7ec98bed1c1e4382-2\"",
     "verified_version": "XYAO-W00-PRELOAD 206.1.0.3(C00R1)"
   },
@@ -3535,7 +3535,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 16631517902,
-    "sha256": null,
+    "sha256": "798e057955816a43fc7092ed805e5b4cdfa79215477be8405ef5a23679e2aa0f",
     "etag": "\"2278817bd662eb8a3c1171074b6b3957-159\"",
     "verified_version": "GEM-LGRP3-CHN 207.0.0.130(SP9)"
   },
@@ -3580,7 +3580,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 2481004094,
-    "sha256": null,
+    "sha256": "a2b0c33e70fdbff3e338f4c17991ec5893e34d967894c143b9ec2a1a60935da4",
     "etag": "\"134f09aa6ab4c3fd1bd8b21962858e1b-24\"",
     "verified_version": "GEM-W00-PRELOAD 207.0.0.3(C00R3)"
   },
@@ -3610,7 +3610,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 6726255237,
-    "sha256": null,
+    "sha256": "a9618330864eb1a163841c87285d8f91875372b099557e3367c5ef0f6c925ee3",
     "etag": "\"ebe89e0a779b0c80049e570351cc9b80-65\"",
     "verified_version": "MIS-LGRP1-CHN 207.0.0.111(SP16)"
   },
@@ -3640,9 +3640,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 10928,
-    "sha256": null,
+    "sha256": "a253cee4b2f1bd85e24506a3afaf43c7d402d5ff3b4bbe41494306c0686556cf",
     "etag": "\"bd83e521873cc07f5b84d7e507400367\"",
-    "verified_version": ""
+    "verified_version": "MIS-AL00-CUST 207.0.0.111(C00)"
   },
   {
     "brand": "huawei",
@@ -3672,7 +3672,7 @@
     "size": 567790134,
     "sha256": "ad4e4fa8e3df7415af2fde48a5eeeb2a3338ab0c28040cb3bace14a14d7a7f3c",
     "etag": "\"6cbc6b47e3eb1dae2b3250efa213add2-6\"",
-    "verified_version": ""
+    "verified_version": "MIS-AL00-PRELOAD 207.0.0.2(C00R4)"
   },
   {
     "brand": "huawei",
@@ -3684,9 +3684,10 @@
     "source": "酷安; firmwarefetcher.ljlvink.top",
     "captured_at": "2026-12-31",
     "expires_at": null,
-    "size": 18007682730,
+    "size": 14949262052,
     "sha256": "b513d823f5123e0db3fade9e1799fd01a086b64de68272e3e359780e134720d6",
-    "etag": "\"875bb09061a07a97ed9ffcaf2121e337-143\""
+    "etag": "\"875bb09061a07a97ed9ffcaf2121e337-143\"",
+    "verified_version": "ACO-LGRP1-CHN 207.0.0.136(SP6)"
   },
   {
     "brand": "huawei",
@@ -3924,7 +3925,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 10615,
-    "sha256": null,
+    "sha256": "95fe0d0265de08d13fe06abb7b8f030703a65baeb524e797183e191072d85a41",
     "etag": "\"1ffd81768cd7c9cad2fbb23a3600fae5\"",
     "verified_version": "ADY-AL10-CUST 205.1.0.128(C00)"
   },
@@ -3954,7 +3955,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 483352710,
-    "sha256": null,
+    "sha256": "546df02e092ce39d37a7bbfb64c7003f6c68cd38f7e147944999c27d5900334d",
     "etag": "\"ad2102008ec9b55c717026ceec8106b1-5\"",
     "verified_version": "ADY-AL10-PRELOAD 205.1.0.1(C00R5)"
   },
@@ -3984,7 +3985,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 6683983841,
-    "sha256": null,
+    "sha256": "1edec8c920f1efcbe3afdff868de816572b3a0246c94e083984bf95a24453cba",
     "etag": "\"7cf5ec7e68b6206f41344aaf7e5c009a-64\"",
     "verified_version": "HBN-LGRP1-CHN 206.0.0.107(SP2)"
   },
@@ -3999,7 +4000,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 7050120690,
-    "sha256": null,
+    "sha256": "36fbb2d601ddf94a4b6542f5a58ecf5337344c0ad3cdd2090e4e894e771a154b",
     "etag": "\"09800934c27f34b3383fa8661d2f02fd-68\"",
     "verified_version": "HBN-LGRP1-CHN 207.0.0.107(SP8)"
   },
@@ -4029,7 +4030,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 7117321302,
-    "sha256": null,
+    "sha256": "03dd10748037ec0e67dd1684ffbedbcfeba7dfaf40aa4b07a0ef368a94b3edfd",
     "etag": "\"7f52752c18c314c7107435a76609fa7d-68\"",
     "verified_version": "HBN-LGRP1-CHN 207.0.0.130(SP6)"
   },
@@ -4044,7 +4045,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 10579,
-    "sha256": null,
+    "sha256": "2a7446f1e472e6310e4eda727c94e3b0566154e677a4d6953f93557ce0e73301",
     "etag": "\"22c0bfde14f5e543e82c37befaf1db82\"",
     "verified_version": "HBN-AL10-CUST 206.0.0.107(C00)"
   },
@@ -4059,7 +4060,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 11179,
-    "sha256": null,
+    "sha256": "ba44179ccbdf4e32a3397ee260dceb08ed88c0f6526170bccde2c416a2c6a800",
     "etag": "\"d57a30d281b1a1a629d5ba63a67779ea\"",
     "verified_version": "HBN-AL10-CUST 207.0.0.105(C00)"
   },
@@ -4089,7 +4090,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 11184,
-    "sha256": null,
+    "sha256": "c334c1638b7f1094c9319d3a7e5276678e811e7eb791a38c6119e86193850cb8",
     "etag": "\"b1060a815e303008b9881f2162dd6f7c\"",
     "verified_version": "HBN-AL10-CUST 207.0.0.130(C00)"
   },
@@ -4134,7 +4135,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 451902825,
-    "sha256": null,
+    "sha256": "215ca0944413744648893bdcdcad9ede7a58f1fa0585ea58d4462725f61858fa",
     "etag": "\"3c519ecc2881567af40b34422e99055a-5\"",
     "verified_version": "HBN-AL10-PRELOAD 206.0.0.4(C00R3)"
   },
@@ -4164,7 +4165,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 563480546,
-    "sha256": null,
+    "sha256": "cc7156075c89a4cbef411a78be0ee002ca545bda5e2d9e80e585357c518affe0",
     "etag": "\"1e6ea0e0bc179ff3a374a0d19c1b0dda-6\"",
     "verified_version": "HBN-AL10-PRELOAD 207.0.0.2(C00R3)"
   },
@@ -4299,7 +4300,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 13962220370,
-    "sha256": null,
+    "sha256": "21dcdc48bd1ac0c46f594afb2d4891586c100c5d0c7a5410f48b8ef43b78a320",
     "etag": "\"3cc70dcaee3b3d7611f3e1d5771c689e-134\"",
     "verified_version": "LMR-LGRP1-CHN 206.0.0.130(SP25)"
   },
@@ -4314,9 +4315,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 11233,
-    "sha256": null,
+    "sha256": "381e82926d9917c25e272ed94a22da8c321e490dca8d6db693b8a92ac419f3cf",
     "etag": "\"75151cec3df4f5cb5121f3e477aff1e5\"",
-    "verified_version": ""
+    "verified_version": "LMR-AL00-CUST 206.0.0.130(C00)"
   },
   {
     "brand": "huawei",
@@ -4329,9 +4330,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 1633083992,
-    "sha256": null,
+    "sha256": "7320f63b454d5f50735683445ea791f227a620a80964b7b1ba6f9e1bc948c82e",
     "etag": "\"3b3ddebf99380837ea3c192ddfcb2361-16\"",
-    "verified_version": ""
+    "verified_version": "LMR-AL00-PRELOAD 206.0.0.7(C00R7)"
   },
   {
     "brand": "huawei",
@@ -4419,7 +4420,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 12159319967,
-    "sha256": null,
+    "sha256": "cbd096ef066e4c3b6c19579fce5574134291f4c52767f23d49bf42583e0f6eed",
     "etag": "\"b2feeceb9d99e0737d9f608eb34d24f0-116\"",
     "verified_version": "LMU-LGRP1-CHN 205.1.0.238(SP11)"
   },
@@ -4449,9 +4450,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 412168,
-    "sha256": null,
+    "sha256": "58583613d7a1c09bfac03f4b3b376e73c6c71117e6862fdafb665d8708d4aca0",
     "etag": "\"f1d4f8282e6b1cdba153c2bb64372262\"",
-    "verified_version": ""
+    "verified_version": "LMU-AL10-CUST 104.3.1.135(C00)"
   },
   {
     "brand": "huawei",
@@ -4464,9 +4465,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 10630,
-    "sha256": null,
+    "sha256": "e8c9456eb21ae7650fa91093343f5e9ca4936eb674ae19638a609252b61dec83",
     "etag": "\"99a04bf3459c8bc612b6e4914f6cf5df\"",
-    "verified_version": ""
+    "verified_version": "LMU-AL10-CUST 205.1.0.235(C00)"
   },
   {
     "brand": "huawei",
@@ -4494,9 +4495,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 953189581,
-    "sha256": null,
+    "sha256": "7680bf9b7f8dd2b4ca06118b757e99f869b03fc5c8f02d785017cb2d14098637",
     "etag": "\"3d4ecb48128e324b64b017d4dbb26a05-10\"",
-    "verified_version": ""
+    "verified_version": "LMU-AL10-PRELOAD 104.3.1.5(C00R7)"
   },
   {
     "brand": "huawei",
@@ -4509,9 +4510,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 1531116797,
-    "sha256": null,
+    "sha256": "7b1bbc32ea01468009289339120068ab7b138bc9d7917f14b235be47b5fc6357",
     "etag": "\"84932ee408eb7146d5f5656e8c1cb8be-15\"",
-    "verified_version": ""
+    "verified_version": "LMU-AL10-PRELOAD 205.1.0.8(C00R7)"
   },
   {
     "brand": "huawei",
@@ -4674,7 +4675,7 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 14607712110,
-    "sha256": null,
+    "sha256": "d77c99ff1655e8dc94b5f4edafb81cfbaf967f05dc4f2bda611f7a3ab5a179e6",
     "etag": "\"c028d736ecb297397d809def6af014b1-140\"",
     "verified_version": "SCA-LGRP1-CHN 206.1.0.117(SP3)"
   },
@@ -4704,9 +4705,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 13065,
-    "sha256": null,
+    "sha256": "4c80951a81fef2ab0908577d7b2a17d3079fd94e78dd34a823b46d3d75c378f2",
     "etag": "\"89392c1884d6d28affc2a20db0d261c9\"",
-    "verified_version": ""
+    "verified_version": "SCA-AL00-CUST 206.1.0.115(C00)"
   },
   {
     "brand": "huawei",
@@ -4734,9 +4735,9 @@
     "captured_at": "2026-12-31",
     "expires_at": null,
     "size": 1896748137,
-    "sha256": null,
+    "sha256": "c4fb279b090813e2e46ff4fc8af48931fa8b39b2cef35278e49d4ca6bc7f9222",
     "etag": "\"2a607e0f8f0a6c7703d6a7377b2db9be-19\"",
-    "verified_version": ""
+    "verified_version": "SCA-AL00-PRELOAD 206.1.0.2(C00R2)"
   },
   {
     "brand": "huawei",
