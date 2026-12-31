@@ -41,7 +41,7 @@ The firmware files are not stored here; only links and metadata.
 The table lists `full_base`, the full package a container needs. `full_cust` and `full_preload` for the same model are in the matching section of [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md).
 
 <!-- STATS:BEGIN -->
-40 links · 12 models · full_base 17 / full_cust 12 / full_preload 11 · sources: hisweet.pro 20, Coolapk 4, Droidmony 5, hmos2sweet 1, hu60 12
+40 links · 12 models · full_base 17 / full_cust 12 / full_preload 11
 <!-- STATS:END -->
 
 ## How to use
@@ -176,7 +176,7 @@ After you submit, GitHub Actions runs `scripts/verify_issue.py`, checks every li
 | [tsryzenstech/hmos2sweet](https://github.com/tsryzenstech/hmos2sweet) | 1 | `lib/fetchfw_catalog.json` |
 | [hu60.cn](https://hu60.cn/q.php/bbs.forum.209.html) | 12 | firmware threads posted by 老虎会游泳 on the 虎绿林 forum, checked thread by thread |
 
-20 + 4 + 5 + 1 + 12 = 42; two links appear both on hisweet and in a Droidmony PR, so both are recorded. 40 after deduplication.
+A link can appear in more than one source; all of them are kept in `source`, separated by `; ` (e.g. `NarYuki/Droidmony PR #134; hisweet.pro/rom.php?id=18`).
 
 ## License
 

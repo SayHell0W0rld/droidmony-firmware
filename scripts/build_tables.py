@@ -224,11 +224,9 @@ def main():
 
     s = st['src']
     stats_zh = (f"{st['rows']} 条直链 · {st['models']} 个机型 · "
-                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']} · "
-                f"来源：hisweet.pro {s['hisweet']}、酷安 {s['酷安']}、Droidmony {s['droidmony']}、hmos2sweet {s['hmos2sweet']}、hu60 {s['hu60']}")
+                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
     stats_en = (f"{st['rows']} links · {st['models']} models · "
-                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']} · "
-                f"sources: hisweet.pro {s['hisweet']}, Coolapk {s['酷安']}, Droidmony {s['droidmony']}, hmos2sweet {s['hmos2sweet']}, hu60 {s['hu60']}")
+                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
 
     blocks = {'README.md': (device_block_zh(with_base, without, st), stats_zh),
               'README.en.md': (device_block_en(with_base, without, st), stats_en)}

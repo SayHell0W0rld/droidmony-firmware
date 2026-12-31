@@ -41,7 +41,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 表里是 `full_base`，建容器用的完整包。同一机型的 `full_cust`、`full_preload` 在 [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md) 对应小节里。
 
 <!-- STATS:BEGIN -->
-40 条直链 · 12 个机型 · full_base 17 / full_cust 12 / full_preload 11 · 来源：hisweet.pro 20、酷安 4、Droidmony 5、hmos2sweet 1、hu60 12
+40 条直链 · 12 个机型 · full_base 17 / full_cust 12 / full_preload 11
 <!-- STATS:END -->
 
 ## 怎么用
@@ -176,7 +176,7 @@ python scripts\verify.py --url "https://..."
 | [tsryzenstech/hmos2sweet](https://github.com/tsryzenstech/hmos2sweet) | 1 | `lib/fetchfw_catalog.json` |
 | [hu60.cn](https://hu60.cn/q.php/bbs.forum.209.html) | 12 | 虎绿林论坛用户 老虎会游泳 分享的固件帖，逐帖核对 |
 
-20 + 4 + 5 + 1 + 12 = 42，其中 2 条在 hisweet 和 Droidmony PR 里都能对上，两边都记；去重后 40 条。
+一条链接可能出现在几个来源里，`source` 字段会都记上，用 `; ` 隔开（例：`NarYuki/Droidmony PR #134; hisweet.pro/rom.php?id=18`）。
 
 ## License
 
