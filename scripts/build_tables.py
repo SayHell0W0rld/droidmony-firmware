@@ -52,15 +52,16 @@ def is_next(version):
 
 
 def human_size(n):
+    # 1024-based, same as Windows Explorer / phone file managers
     if not n:
         return '—'
-    gb = n / 1e9
+    gb = n / 1024 ** 3
     if gb >= 1:
         return f'{gb:.1f} GB'
-    mb = n / 1e6
+    mb = n / 1024 ** 2
     if mb >= 1:
         return f'{mb:.0f} MB'
-    return f'{n / 1e3:.0f} KB'
+    return f'{n / 1024:.0f} KB'
 
 
 def source_md(s):
@@ -83,6 +84,8 @@ def source_md(s):
         elif part.startswith('coolapk.com/feed/'):
             n = part.rsplit('/', 1)[1]
             out.append(f'[酷安 #{n}](https://{part})')
+        elif part == 'firmwarefetcher.ljlvink.top':
+            out.append('[FirmwareFetcher](https://firmwarefetcher.ljlvink.top)')
         else:
             out.append(part)   # 酷安 (no feed link on record)
     return ' · '.join(out)
@@ -92,14 +95,21 @@ def load():
     rows = json.load(open(DB, encoding='utf-8'))
     models = {}
     for r in rows:
-        m = models.setdefault(r['model'], {'code': r['model'], 'name': r['name'], 'rows': []})
+        m = models.setdefault(r['name'], {'name': r['name'], 'rows': []})
         m['rows'].append(r)
     for m in models.values():
         m['rows'].sort(key=lambda r: (PT_ORDER.get(r['package_type'], 9),
                                        parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0),
                                        r['url']))
         m['bases'] = [r for r in m['rows'] if r['package_type'] == 'full_base']
-        fam, disp, key = parse_version(m['rows'][0]['version'])
+        codes = []
+        for r in m['rows']:
+            for c in r['model'].split(';'):
+                if c not in codes:
+                    codes.append(c)
+        m['code'] = ';'.join(codes)
+        top = max(m['rows'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0))
+        fam, disp, key = parse_version(top['version'])
         m['family'] = fam or '未标注版本'
         m['sort'] = key or (0, 0, 0, 0, 0, 0)
     return rows, models
@@ -130,8 +140,8 @@ def stats(rows):
             src['hmos2sweet'] += 1
         if 'hu60' in s:
             src['hu60'] += 1
-    return {'rows': len(rows), 'models': len({r['model'] for r in rows}),
-            'base_models': len({r['model'] for r in rows if r['package_type'] == 'full_base'}),
+    return {'rows': len(rows), 'models': len({r['name'] for r in rows}),
+            'base_models': len({r['name'] for r in rows if r['package_type'] == 'full_base'}),
             'base': pt['full_base'], 'cust': pt['full_cust'], 'preload': pt['full_preload'], 'src': src}
 
 
@@ -140,11 +150,12 @@ def device_block_zh(with_base, without, st):
            '|:--|:--|:--|--:|:--|:--|']
     for m in with_base:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+        code = '<br>'.join(f'`{r["model"]}`' for r in rows)
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
         size = '<br>'.join(human_size(r['size']) for r in rows)
         src = '<br>'.join(source_md(r['source']) for r in rows)
         link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
-        out.append(f"| {m['name']} | `{m['code']}` | {ver} | {size} | {src} | {link} |")
+        out.append(f"| {m['name']} | {code} | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### 只有 cust / preload 包（{len(without)} 个机型）', '',
                 '| 机型 | 型号代码 | 已有包 |', '|:--|:--|:--|']
@@ -161,11 +172,12 @@ def device_block_en(with_base, without, st):
            '|:--|:--|:--|--:|:--|:--|']
     for m in with_base:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+        code = '<br>'.join(f'`{r["model"]}`' for r in rows)
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
         size = '<br>'.join(human_size(r['size']) for r in rows)
         src = '<br>'.join(source_md(r['source']) for r in rows)
         link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
-        out.append(f"| {m['name']} | `{m['code']}` | {ver} | {size} | {src} | {link} |")
+        out.append(f"| {m['name']} | {code} | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### Models with cust / preload packages only ({len(without)})', '',
                 '| Model | Code | Packages |', '|:--|:--|:--|']
