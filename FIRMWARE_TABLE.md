@@ -1,6 +1,6 @@
 # 固件总表
 
-40 条直链，12 个机型：17 个 `full_base`、12 个 `full_cust`、11 个 `full_preload`。
+66 条直链，18 个机型：25 个 `full_base`、21 个 `full_cust`、20 个 `full_preload`。
 
 本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。
 
@@ -10,7 +10,9 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
-| 7.0.0.111(SP12) | full_base | 15.4 GB | 酷安 | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
+| 7.0.0.111(SP12) | full_base | 15.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 13 KB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_cust_CMM-AL00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b7/v3/u7t6oXM6RIqOrtEx2Ie7sA/full/update_full_cust_CMM-AL00_all_cn.zip) |
+| 7.0.0.4 | full_preload | 2.1 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_preload_CMM-AL00_all_cn_R6.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/79/v3/wiFYVu1XSYCbizuinHXn3g/full/update_full_preload_CMM-AL00_all_cn_R6.zip) |
 
 ### Mate X7 · DEL-AL10
 
@@ -26,6 +28,38 @@
 |:--|:--|--:|:--|:--|
 | 7.0.0.111(SP12) | full_base | 15.4 GB | 酷安 | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/90/v3/revbgQvIT7eP4ZiKzRgq5Q/full/update_full_base.zip) |
 
+### Mate X8 · SKY-AL00
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP13) | full_base | 16.2 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/6c/v3/Zuwxs4IKQxG-TD4HNe3Srw/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 13 KB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_cust_SKY-AL00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1c/v3/qQkRSJNRQASbiMzjrSFxcw/full/update_full_cust_SKY-AL00_all_cn.zip) |
+| 7.0.0.2 | full_preload | 2.0 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_preload_SKY-AL00_all_cn_R6.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/af/v3/0QblwyC1QtqfcLaOp2VoWA/full/update_full_preload_SKY-AL00_all_cn_R6.zip) |
+
+### Mate XT 2 非凡大师 · LAP-AL10
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP10) | full_base | 17.9 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/OkY-FlGTQJu47jxibiNASg/full/update_full_base.zip) |
+| 7.0.0.131 | full_cust | 529 MB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_cust_LAP-AL10_ultimate_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/4b/v3/ovj6N5ppRGqaXOuE_jL9TA/full/update_full_cust_LAP-AL10_ultimate_cn.zip) |
+| 7.0.0.4 | full_preload | 1.9 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_preload_LAP-AL10_ultimate_cn_R6.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/69/v3/a9oVS6maRPWjT7U4RpugaQ/full/update_full_preload_LAP-AL10_ultimate_cn_R6.zip) |
+
+### Mate XT 非凡大师 · GRL-AL10;GRL-AL10D
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.111(SP12) | full_base | 7.4 GB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/88/v3/LoZaJ2doSe-L0TxSNK_QEQ/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 16 KB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_cust_GRL-AL10D_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/51/v3/DiSzVn1uRjuQcrtg08RKUg/full/update_full_cust_GRL-AL10D_all_cn.zip) |
+| 7.0.0.4 | full_preload | 1.2 GB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_preload_GRL-AL10D_all_cn_R5.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3e/v3/FI0klDAaQl2Bo782Bwcaow/full/update_full_preload_GRL-AL10D_all_cn_R5.zip) |
+
+### MateBook Fold 非凡大师 · SLM-W32
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP9) | full_base | 15.8 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/51/v3/yDWD5pIHSvO3truxTsLADg/full/update_full_base.zip) |
+| 7.0.0.101 | full_cust | 14 KB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_cust_SLM-W32_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/95/v3/Dz8q8HAtQtuQI4XjuwNvZw/full/update_full_cust_SLM-W32_all_cn.zip) |
+| 7.0.0.1 | full_preload | 3.0 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_preload_SLM-W32_all_cn_R8.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/df/v3/7VuCPB-uSHeyPuLQjcovbg/full/update_full_preload_SLM-W32_all_cn_R8.zip) |
+
 ### MatePad Air 2026 · WKI-W10;WKI-W10G
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
@@ -33,6 +67,14 @@
 | 7.0.0.130(SP12) | full_base | 9.8 GB | [Droidmony PR #133](https://github.com/NarYuki/Droidmony/pull/133) · [hisweet #24](https://hisweet.pro/rom.php?id=24) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/rhUs9CwYR0GsTP1D4ryFIg/full/update_full_base.zip) |
 | 7.0.0.130(SP12) | full_cust | 13 KB | [hisweet #24](https://hisweet.pro/rom.php?id=24) | [update_full_cust_WKI-W10_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/9a/v3/QyFpX_xrRVmzwjrGujOHgg/full/update_full_cust_WKI-W10_all_cn.zip) |
 | 7.0.0.130(SP12) | full_preload | 2.4 GB | [hisweet #24](https://hisweet.pro/rom.php?id=24) | [update_full_preload_WKI-W10_all_cn_R5.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/64/v3/PNwiBXuoTdCeYYFvOpPTDA/full/update_full_preload_WKI-W10_all_cn_R5.zip) |
+
+### MatePad Pro Max · GEM-W00
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP9) | full_base | 16.6 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1/v3/M8lxU-f9RDCTOhDvCmmVsQ/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 13 KB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_cust_GEM-W00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/a5/v3/E64F1sgvTMSKz-22S8odTg/full/update_full_cust_GEM-W00_all_cn.zip) |
+| 7.0.0.3 | full_preload | 2.5 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_preload_GEM-W00_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/25/v3/b2cvW6GOQO6aLIPBNY0WpA/full/update_full_preload_GEM-W00_all_cn_R3.zip) |
 
 ### Nova 13 Pro · MIS-AL00
 
@@ -65,11 +107,23 @@
 | 6.1.0.130(SP15) | full_base | 12.2 GB | [hu60 #107430](https://hu60.cn/q.php/bbs.topic.107430.html) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b9/v3/gXTGT8ZnSTaomonFYoETrA/full/update_full_base.zip) |
 | 7.0.0.105(SP10) | full_base | 12.0 GB | [Droidmony Firmware.kt](https://github.com/NarYuki/Droidmony/blob/main/shared/src/jvmMain/kotlin/Firmware.kt) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b3/v3/1T3Rl5lJSrmu4ysms3HOZw/full/update_full_base.zip) |
 | 7.0.0.107(SP7) | full_base | 11.8 GB | [hu60 #107572](https://hu60.cn/q.php/bbs.topic.107572.html) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/43/v3/7iUm9qRlQgm4LTz5ut812A/full/update_full_base.zip) |
-| 7.0.0.130(SP9) | full_base | 12.6 GB | 酷安 | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3e/v3/bcvgNVr4SCy6skxeUUOaYw/full/update_full_base.zip) |
+| 7.0.0.111(SP7) | full_base | 12.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f3/v3/LNRLg8OxS8GSQ-vHXFRU4A/full/update_full_base.zip) |
+| 7.0.0.130(SP9) | full_base | 12.6 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3e/v3/bcvgNVr4SCy6skxeUUOaYw/full/update_full_base.zip) |
 | 6.1.0.100 | full_cust | 14 KB | [hu60 #107430](https://hu60.cn/q.php/bbs.topic.107430.html) | [update_full_cust_HAD-W24_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3/v3/WXXfZzSNSnGUneaj_dhpDg/full/update_full_cust_HAD-W24_all_cn.zip) |
-| 7.0.0.100 | full_cust | 13 KB | [hu60 #107543](https://hu60.cn/q.php/bbs.topic.107543.html) · [hu60 #107572](https://hu60.cn/q.php/bbs.topic.107572.html) · [hu60 #107658](https://hu60.cn/q.php/bbs.topic.107658.html) | [update_full_cust_HAD-W24_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/71/v3/Wj_ZcUq0S3ifhTVXJ2-ynA/full/update_full_cust_HAD-W24_all_cn.zip) |
+| 7.0.0.100 | full_cust | 13 KB | [hu60 #107543](https://hu60.cn/q.php/bbs.topic.107543.html) · [hu60 #107572](https://hu60.cn/q.php/bbs.topic.107572.html) · [hu60 #107658](https://hu60.cn/q.php/bbs.topic.107658.html) · [酷安 #75436055](https://coolapk.com/feed/75436055) · [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_cust_HAD-W24_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/71/v3/Wj_ZcUq0S3ifhTVXJ2-ynA/full/update_full_cust_HAD-W24_all_cn.zip) |
 | 6.1.0.3 | full_preload | 3.7 GB | [hu60 #107430](https://hu60.cn/q.php/bbs.topic.107430.html) | [update_full_preload_HAD-W24_all_cn_R13.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/4b/v3/KNwbugwqSau9WI8TVRC1ZA/full/update_full_preload_HAD-W24_all_cn_R13.zip) |
-| 7.0.0.5 | full_preload | 3.7 GB | [hu60 #107572](https://hu60.cn/q.php/bbs.topic.107572.html) · [hu60 #107658](https://hu60.cn/q.php/bbs.topic.107658.html) | [update_full_preload_HAD-W24_all_cn_R13.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ed/v3/32EV2Np_TMCY3seBmVu0uw/full/update_full_preload_HAD-W24_all_cn_R13.zip) |
+| 7.0.0.5 | full_preload | 3.7 GB | [hu60 #107572](https://hu60.cn/q.php/bbs.topic.107572.html) · [hu60 #107658](https://hu60.cn/q.php/bbs.topic.107658.html) · [酷安 #75436055](https://coolapk.com/feed/75436055) · [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_preload_HAD-W24_all_cn_R13.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ed/v3/32EV2Np_TMCY3seBmVu0uw/full/update_full_preload_HAD-W24_all_cn_R13.zip) |
+
+### MatePad Pro 11 2024 · XYAO-W00
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 6.1.0.117(SP6) | full_base | 7.0 GB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/0b/v3/LZFdGS59R8206brlHm2RGg/full/update_full_base.zip) |
+| 7.0.0.111(SP8) | full_base | 7.0 GB | [酷安 #74834333](https://coolapk.com/feed/74834333) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f4/v3/Ehy6KKWOTem3nfNtevAs-Q/full/update_full_base.zip) |
+| 6.1.0.115 | full_cust | 16 KB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_cust_XYAO-W00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/89/v3/L81FMGfpQuCOp-C_K4BgJw/full/update_full_cust_XYAO-W00_all_cn.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [酷安 #74834333](https://coolapk.com/feed/74834333) | [update_full_cust_XYAO-W00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/82/v3/tcdgNZtdQwOg7PbRnqWM3g/full/update_full_cust_XYAO-W00_all_cn.zip) |
+| 6.1.0.3 | full_preload | 169 MB | [酷安 #74812854](https://coolapk.com/feed/74812854) | [update_full_preload_XYAO-W00_all_cn_R1.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/2e/v3/shlPt92VRz2eB3rv-JEzGQ/full/update_full_preload_XYAO-W00_all_cn_R1.zip) |
+| 7.0.0.2 | full_preload | 254 MB | [酷安 #74834333](https://coolapk.com/feed/74834333) | [update_full_preload_XYAO-W00_all_cn_R1.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/35/v3/zEa3ESAMSpeHiEu0llFDnw/full/update_full_preload_XYAO-W00_all_cn_R1.zip) |
 
 ### Pura 90 Pro Max · SCA-AL00
 
@@ -100,7 +154,9 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
-| 5.1.0.128(SP5) | full_base | 5.7 GB | [hmos2sweet](https://github.com/tsryzenstech/hmos2sweet/blob/main/lib/fetchfw_catalog.json) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c9/v3/fm2MH0XMR0m9EpxI0L2Zww/full/update_full_base.zip) |
+| 5.1.0.128(SP5) | full_base | 5.7 GB | [hmos2sweet](https://github.com/tsryzenstech/hmos2sweet/blob/main/lib/fetchfw_catalog.json) · [酷安 #66374986](https://coolapk.com/feed/66374986) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c9/v3/fm2MH0XMR0m9EpxI0L2Zww/full/update_full_base.zip) |
+| 5.1.0.128 | full_cust | 11 KB | [酷安 #66374986](https://coolapk.com/feed/66374986) | [update_full_cust_ADY-AL10_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c2/v3/tVBQfpibS_iSBJNMIP0eRg/full/update_full_cust_ADY-AL10_all_cn.zip) |
+| 5.1.0.1 | full_preload | 483 MB | [酷安 #66374986](https://coolapk.com/feed/66374986) | [update_full_preload_ADY-AL10_all_cn_R5.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/96/v3/UjcpmcgwQZ-RF95Ef4UUxg/full/update_full_preload_ADY-AL10_all_cn_R5.zip) |
 
 ### Pura 80 Ultra · LMU-AL10
 

@@ -62,9 +62,29 @@ def parse_update_info(url: str):
     while off + p + 46 <= len(tail) and tail[off + p:off + p + 4] == b'PK\x01\x02':
         method = int.from_bytes(tail[off + p + 10:off + p + 12], 'little')
         comp = int.from_bytes(tail[off + p + 20:off + p + 24], 'little')
+        uncomp = int.from_bytes(tail[off + p + 24:off + p + 28], 'little')
         nl, xl, cl = struct.unpack_from('<HHH', tail, off + p + 28)
         name = tail[off + p + 46:off + p + 46 + nl].decode('utf-8', 'replace')
         local = int.from_bytes(tail[off + p + 42:off + p + 46], 'little')
+        if local == 0xffffffff or comp == 0xffffffff:
+            # ZIP64: sizes/offset live in the 0x0001 extra field, in this order.
+            extra = tail[off + p + 46 + nl:off + p + 46 + nl + xl]
+            q = 0
+            while q + 4 <= len(extra):
+                hid = int.from_bytes(extra[q:q + 2], 'little')
+                hsz = int.from_bytes(extra[q + 2:q + 4], 'little')
+                if hid == 0x0001:
+                    body = extra[q + 4:q + 4 + hsz]
+                    j = 0
+                    if uncomp == 0xffffffff:
+                        j += 8
+                    if comp == 0xffffffff and j + 8 <= len(body):
+                        comp = int.from_bytes(body[j:j + 8], 'little')
+                        j += 8
+                    if local == 0xffffffff and j + 8 <= len(body):
+                        local = int.from_bytes(body[j:j + 8], 'little')
+                    break
+                q += 4 + hsz
         if name in ('packageinfo.mbn', 'package_info', 'VERSION.mbn'):
             h = tail[local - tail_start:local - tail_start + 30] if total and local >= tail_start else None
             if h is None or h[:4] != b'PK\x03\x04':

@@ -80,8 +80,11 @@ def source_md(s):
         elif part.startswith('hu60.cn/q.php/bbs.topic.'):
             n = part.split('.')[-2]
             out.append(f'[hu60 #{n}](https://{part})')
+        elif part.startswith('coolapk.com/feed/'):
+            n = part.rsplit('/', 1)[1]
+            out.append(f'[酷安 #{n}](https://{part})')
         else:
-            out.append(part)   # 酷安
+            out.append(part)   # 酷安 (no feed link on record)
     return ' · '.join(out)
 
 
@@ -117,7 +120,7 @@ def stats(rows):
     src = {'酷安': 0, 'hisweet': 0, 'droidmony': 0, 'hmos2sweet': 0, 'hu60': 0}
     for r in rows:
         s = r['source']
-        if '酷安' in s:
+        if '酷安' in s or 'coolapk.com' in s:
             src['酷安'] += 1
         if 'hisweet' in s:
             src['hisweet'] += 1
