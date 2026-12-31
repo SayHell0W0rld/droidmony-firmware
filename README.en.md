@@ -24,7 +24,7 @@ The firmware files are not stored here; only links and metadata.
 <!-- DEVICES:BEGIN -->
 | Model | Code | Version | Size | Source | Link |
 |:--|:--|:--|--:|:--|:--|
-| Mate 90 Pro Max | `CMM-AL00` | 7.0.0.111(SP12) | 15.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
+| Mate 90 Pro Max | `CMM-AL00` | 7.0.0.111(SP12) | 15.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) · [酷安 #75873479](https://coolapk.com/feed/75873479) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
 | Mate X7 | `DEL-AL10` | 7.0.0.130(SP6) | 15.6 GB | [Droidmony PR #134](https://github.com/NarYuki/Droidmony/pull/134) · [hisweet #18](https://hisweet.pro/rom.php?id=18) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/45/v3/np2msPOIRNaYir9iaWJM6A/full/update_full_base.zip) |
 | Mate X7 典藏版 | `DEL-AL20` | 7.0.0.111(SP12) | 15.4 GB | 酷安 | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/90/v3/revbgQvIT7eP4ZiKzRgq5Q/full/update_full_base.zip) |
 | Mate X8 | `SKY-AL00` | 7.0.0.130(SP13) | 16.2 GB | [酷安 #75436055](https://coolapk.com/feed/75436055) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/6c/v3/Zuwxs4IKQxG-TD4HNe3Srw/full/update_full_base.zip) |

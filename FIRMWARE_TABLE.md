@@ -10,7 +10,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
-| 7.0.0.111(SP12) | full_base | 15.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
+| 7.0.0.111(SP12) | full_base | 15.4 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) · [酷安 #75873479](https://coolapk.com/feed/75873479) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ad/v3/HiFIVW-6TU6JZGG40o7Yhw/full/update_full_base.zip) |
 | 7.0.0.111 | full_cust | 13 KB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_cust_CMM-AL00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b7/v3/u7t6oXM6RIqOrtEx2Ie7sA/full/update_full_cust_CMM-AL00_all_cn.zip) |
 | 7.0.0.4 | full_preload | 2.1 GB | [酷安 #74628929](https://coolapk.com/feed/74628929) | [update_full_preload_CMM-AL00_all_cn_R6.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/79/v3/wiFYVu1XSYCbizuinHXn3g/full/update_full_preload_CMM-AL00_all_cn_R6.zip) |
 
