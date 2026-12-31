@@ -5,7 +5,7 @@ Droidmony needs a Huawei firmware package (`update_full_base.zip`) to create a c
 The firmware files are not stored here; only links and metadata. Each link was only checked with HTTP Range, not downloaded in full — see [Disclaimer](#disclaimer).
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](LICENSE)
-[![links](https://img.shields.io/badge/links-434%20range--checked-brightgreen.svg)](firmware.json)
+[![links](https://img.shields.io/badge/links-400%20range--checked-brightgreen.svg)](firmware.json)
 [![for Droidmony](https://img.shields.io/badge/for-Droidmony-purple.svg)](https://github.com/NarYuki/Droidmony)
 
 ## Contents
@@ -25,13 +25,6 @@ The firmware files are not stored here; only links and metadata. Each link was o
 <!-- DEVICES:BEGIN -->
 | Model | Code | Version | Size | Source | Link |
 |:--|:--|:--|--:|:--|:--|
-| ADE-AL10 | `ADE-AL10` | 7.0.0.130(SP6) | 6.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/58/v3/3aO4z1H7RYmDO1fi6otHXg/full/update_full_base.zip) |
-| ADL-AL00 | `ADL-AL00` | 7.0.0.130(SP6) | 6.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/cb/v3/UTe7v-KGSYK95FKAHQUK4A/full/update_full_base.zip) |
-| ASTN-W10 | `ASTN-W10` | 7.0.0.130(SP16) | 9.5 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/55/v3/0tzUANeAQcSGs_pZayGABA/full/update_full_base.zip) |
-| BKYM-W00 | `BKYM-W10;BKYM-W00` | 7.0.0.111(SP16) | 6.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d4/v3/zuYzmIWzSEy7oJqj3ekx1g/full/update_full_base.zip) |
-| BKYM-W20 | `BKYM-W20;BKYM-W21` | 7.0.0.111(SP16) | 6.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/Tg9LrR5_T22gPclfeHkb_w/full/update_full_base.zip) |
-| JDY-AL50 | `JDY-AL50;JDY-AL60;JDY-TL70;JDY-AL10;JDY-AL20;JDY-TL30;JDY-AL40` | 7.0.0.130(SP6) | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ff/v3/_xDgSMYiT3qOUlSJmyJA6A/full/update_full_base.zip) |
-| JDY-AL80 | `JDY-AL80` | 7.0.0.130(SP6) | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ba/v3/Ne_sw9zTTxKIQO1E-tFwJQ/full/update_full_base.zip) |
 | Mate 60 | `BRA-AL00` | 7.0.0.130(SP6) | 6.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/bb/v3/QOixWb_6S2GZDwBgZrEa3A/full/update_full_base.zip) |
 | Mate 60 Pro | `ALN-AL00;ALN-AL80;ALN-AL10;ALN-AL10P` | 7.0.0.130(SP6) | 6.8 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d5/v3/QY_D0WXLSpiSel1-Efo88Q/full/update_full_base.zip) |
 | Mate 70 | `CLS-AL00;CLS-AL30` | 7.0.0.130(SP6) | 7.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/18/v3/FP7BcNKIShuqpq-PiV61Zw/full/update_full_base.zip) |
@@ -106,9 +99,6 @@ The firmware files are not stored here; only links and metadata. Each link was o
 | Pura X | `VDE-AL10;VDE-AL10A;VDE-AL00` | 7.0.0.130(SP6) | 12.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/93/v3/9wWcI2yNSkaE2sbxCRxdJg/full/update_full_base.zip) |
 | Pura X Max | `HOP-AL00`<br>`HOP-AL10` | 7.0.0.130(SP6)<br>7.0.0.130(SP6) | 15.1 GB<br>15.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b7/v3/IVaco8iZQwW2LBRilbfPWw/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c1/v3/otHDjud8T4SBQTm8XKn8zA/full/update_full_base.zip) |
 | Pura X View | `VOL-AL00` | 7.0.0.136(SP8) | 14.3 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/24/v3/lS3mhJTRQNebqOGjZ8ogug/full/update_full_base.zip) |
-| SUPN-AL91 | `SUPN-AL91` | 7.0.0.136(SP9) | 12.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/94/v3/1HqlmbIsTQ-73YYmz_PwQg/full/update_full_base.zip) |
-| TGRM-W30DM | `TGRM-W30;TGRM-W30DM` | 7.0.0.111(SP18) | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f6/v3/OdAUDyYmRjqkd2tbVFiogg/full/update_full_base.zip) |
-| TGRM-W40 | `TGRM-W40` | 7.0.0.111(SP18) | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ab/v3/KcIU4R8uTr-J7QWyrcRmHQ/full/update_full_base.zip) |
 | 畅享 100 / 畅享 100m | `JAL-AL90;JAL-AL66;JAL-TL76` | 7.0.0.136(SP6) | 7.5 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3c/v3/eHtIW59DT9qL5vkcJLi20g/full/update_full_base.zip) |
 | 畅享 100 Pro | `CHZ-AL60` | 7.0.0.136(SP6) | 8.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/63/v3/YkYtf33yTPODpK_P581k8A/full/update_full_base.zip) |
 | 畅享 100 Pro Max | `YEW-AL80` | 7.0.0.136(SP6) | 8.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b5/v3/pByktL3aRhWDMcaIzQ4rLA/full/update_full_base.zip) |
@@ -119,10 +109,8 @@ The firmware files are not stored here; only links and metadata. Each link was o
 
 The table lists `full_base`, the full package a container needs. `full_cust` and `full_preload` for the same model are in the matching section of [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md).
 
-For 10 rows the model name is the code itself (`ADE-AL10`, `ADL-AL00`, `ASTN-W10`, `BKYM-W00`, `BKYM-W20`, `JDY-AL50`, `JDY-AL80`, `SUPN-AL91`, `TGRM-W30DM`, `TGRM-W40`): FirmwareFetcher has no marketing name for those devices yet.
-
 <!-- STATS:BEGIN -->
-434 links · 90 models · full_base 133 / full_cust 151 / full_preload 150
+400 links · 80 models · full_base 123 / full_cust 139 / full_preload 138
 <!-- STATS:END -->
 
 ## How to use
@@ -141,7 +129,7 @@ Whether a phone can run Droidmony is up to [the main repository](https://github.
 
 | File | What |
 |---|---|
-| [`firmware.json`](firmware.json) | all 434 links, structured |
+| [`firmware.json`](firmware.json) | all 400 links, structured |
 | [`FIRMWARE_TABLE.md`](FIRMWARE_TABLE.md) | full table: one section per model, cust / preload included |
 | [`data/device_models.json`](data/device_models.json) | 79 recent models, code → name (harvest target list, from FirmwareFetcher) |
 
@@ -192,7 +180,7 @@ https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/{xx}/v3/{toke
 | `{token}` | 22-char base64url, about 128 bit, not enumerable |
 | `{file}` | `update_full_base.zip` / `update_full_cust_*.zip` / `update_full_preload_*.zip` |
 
-The same directory also has `filelist.xml` with file names, `sha256`, `size`, plus `<vendorInfo>`, `<cloudRomInfo>` and `<osCompatibleVersion>`. All 434 links have one; checked.
+The same directory also has `filelist.xml` with file names, `sha256`, `size`, plus `<vendorInfo>`, `<cloudRomInfo>` and `<osCompatibleVersion>`. All 400 links have one; checked.
 
 Field notes: [docs/URL_ANALYSIS.md](docs/URL_ANALYSIS.md).
 
@@ -251,7 +239,7 @@ After you submit, GitHub Actions runs `scripts/verify_issue.py`, checks every li
 
 | Source | Links | Notes |
 |---|---:|---|
-| [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | 383 | ljlvink's Huawei firmware database ([ljlvink/FirmwareFetcher](https://github.com/ljlvink/FirmwareFetcher)). One record per device code: the newest NEXT record that ships an `update_full_base.zip`; `sha256` and `size` come from its `filelist.xml` |
+| [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | 349 | ljlvink's Huawei firmware database ([ljlvink/FirmwareFetcher](https://github.com/ljlvink/FirmwareFetcher)). One record per device code: the newest NEXT record that ships an `update_full_base.zip`; `sha256` and `size` come from its `filelist.xml` |
 | [hisweet.pro](https://hisweet.pro) | 20 | public firmware index, each link has a `rom.php?id=N` page |
 | [酷安 (Coolapk)](https://www.coolapk.com) | 34 | firmware threads shared by Coolapk users (thread links in the Source column); 2 without a thread link |
 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 5 | `offers` in `Firmware.kt`, PR [#133](https://github.com/NarYuki/Droidmony/pull/133) / [#134](https://github.com/NarYuki/Droidmony/pull/134) |
