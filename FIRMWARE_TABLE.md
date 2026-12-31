@@ -1,12 +1,72 @@
 # 固件总表
 
-400 条直链，80 个机型：123 个 `full_base`、139 个 `full_cust`、138 个 `full_preload`。
+434 条直链，90 个机型：133 个 `full_base`、151 个 `full_cust`、150 个 `full_preload`。
 
 本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。
 
 链接只做过 HTTP Range 校验（206 + 读包内版本信息），没有逐条完整下载，见 [README](README.md#免责声明)。
 
 ## HarmonyOS 7.0
+
+### ADE-AL10 · ADE-AL10
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP6) | full_base | 6.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/58/v3/3aO4z1H7RYmDO1fi6otHXg/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_ADE-AL10_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/45/v3/AS2MbW1vQiKIVjzTgN0GKg/full/update_full_cust_ADE-AL10_all_cn.zip) |
+| 7.0.0.2 | full_preload | 598 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ADE-AL10_all_cn_R2.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/3c/v3/i80ijcbaRWWIQWtAgR-qDg/full/update_full_preload_ADE-AL10_all_cn_R2.zip) |
+
+### ADL-AL00 · ADL-AL00
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP6) | full_base | 6.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/cb/v3/UTe7v-KGSYK95FKAHQUK4A/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_ADL-AL00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d2/v3/dWzX8Ad1SJe88VQUjJwGXg/full/update_full_cust_ADL-AL00_all_cn.zip) |
+| 7.0.0.1 | full_preload | 554 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ADL-AL00_all_cn_R2.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/a0/v3/NHV-07wFQX66K32DbiM70w/full/update_full_preload_ADL-AL00_all_cn_R2.zip) |
+
+### ASTN-W10 · ASTN-W10
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP16) | full_base | 9.5 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/55/v3/0tzUANeAQcSGs_pZayGABA/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 13 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_ASTN-W10_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/29/v3/Zp_bSmdPQlqJzNbAIf5yUw/full/update_full_cust_ASTN-W10_all_cn.zip) |
+| 7.0.0.5 | full_preload | 1.3 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ASTN-W10_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/01/v3/bDfypD3ZTZmGHhwWeX87hg/full/update_full_preload_ASTN-W10_all_cn_R3.zip) |
+
+### BKYM-W00 · BKYM-W10;BKYM-W00
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.111(SP16) | full_base | 6.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d4/v3/zuYzmIWzSEy7oJqj3ekx1g/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_BKYM-W10_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/86/v3/986zp7EsQpKKm3QwMNwqYA/full/update_full_cust_BKYM-W10_all_cn.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_BKYM-W00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/cb/v3/gZrOH7ndREWwGzw7lZm8pg/full/update_full_cust_BKYM-W00_all_cn.zip) |
+| 7.0.0.2 | full_preload | 70 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_BKYM-W00_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/30/v3/vBrEPsNPRfONixA0o5GZuw/full/update_full_preload_BKYM-W00_all_cn_R3.zip) |
+| 7.0.0.2 | full_preload | 70 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_BKYM-W10_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/6f/v3/dwUmxu5ySmSSrnJK8wBCkw/full/update_full_preload_BKYM-W10_all_cn_R3.zip) |
+
+### BKYM-W20 · BKYM-W20;BKYM-W21
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.111(SP16) | full_base | 6.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/Tg9LrR5_T22gPclfeHkb_w/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_BKYM-W20_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/fe/v3/BwN522-2QYiMf7zE5Fj69Q/full/update_full_cust_BKYM-W20_all_cn.zip) |
+| 7.0.0.2 | full_preload | 70 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_BKYM-W20_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/81/v3/DPNiViKIR1-BHiDYZghtkQ/full/update_full_preload_BKYM-W20_all_cn_R3.zip) |
+
+### JDY-AL50 · JDY-AL50;JDY-AL60;JDY-TL70;JDY-AL10;JDY-AL20;JDY-TL30;JDY-AL40
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP6) | full_base | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ff/v3/_xDgSMYiT3qOUlSJmyJA6A/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_JDY-AL60_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1b/v3/b59JT4RtTie8jBZ9ERaVCw/full/update_full_cust_JDY-AL60_all_cn.zip) |
+| 7.0.0.130 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_JDY-AL50_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/6/v3/QlBjShr5RP6teL2PUD4cKw/full/update_full_cust_JDY-AL50_all_cn.zip) |
+| 7.0.0.3 | full_preload | 1.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_JDY-AL50_all_cn_R2.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/62/v3/-AGPIrJYRE6m8cegL1hKCQ/full/update_full_preload_JDY-AL50_all_cn_R2.zip) |
+| 7.0.0.3 | full_preload | 1.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_JDY-AL60_all_cn_R2.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/e3/v3/tEzKyE_ORLaVRCL_n3ddTA/full/update_full_preload_JDY-AL60_all_cn_R2.zip) |
+
+### JDY-AL80 · JDY-AL80
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.130(SP6) | full_base | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ba/v3/Ne_sw9zTTxKIQO1E-tFwJQ/full/update_full_base.zip) |
+| 7.0.0.130 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_JDY-AL80_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/9d/v3/fbBLXqx3RQS86Uu76lTOZg/full/update_full_cust_JDY-AL80_all_cn.zip) |
+| 7.0.0.3 | full_preload | 1.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_JDY-AL80_all_cn_R1.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ba/v3/vl5vQHaJSSWPjZn-JhTb8g/full/update_full_preload_JDY-AL80_all_cn_R1.zip) |
 
 ### Mate 60 · BRA-AL00
 
@@ -618,6 +678,30 @@
 | 7.0.0.136(SP8) | full_base | 14.3 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/24/v3/lS3mhJTRQNebqOGjZ8ogug/full/update_full_base.zip) |
 | 7.0.0.130 | full_cust | 12 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_VOL-AL00_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/60/v3/TQdwLZKHQKC_OLZLx8IGOQ/full/update_full_cust_VOL-AL00_all_cn.zip) |
 | 7.0.0.6 | full_preload | 1.9 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_VOL-AL00_all_cn_R5.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/37/v3/bRVF40jQRJOhgfYC4WUgbg/full/update_full_preload_VOL-AL00_all_cn_R5.zip) |
+
+### SUPN-AL91 · SUPN-AL91
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.136(SP9) | full_base | 12.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/94/v3/1HqlmbIsTQ-73YYmz_PwQg/full/update_full_base.zip) |
+| 7.0.0.116 | full_cust | 3.3 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_SUPN-AL91_demo_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/bf/v3/dT-h8D-WSmCWbgGnCluP7w/full/update_full_cust_SUPN-AL91_demo_cn.zip) |
+| 7.0.0.4 | full_preload | 1.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_SUPN-AL91_demo_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/18/v3/DuMAUXufTgiclxWJ6PNB2w/full/update_full_preload_SUPN-AL91_demo_cn_R4.zip) |
+
+### TGRM-W30DM · TGRM-W30;TGRM-W30DM
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.111(SP18) | full_base | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f6/v3/OdAUDyYmRjqkd2tbVFiogg/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_TGRM-W30DM_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d6/v3/bULORM5hSAegE_Rf5L85AA/full/update_full_cust_TGRM-W30DM_all_cn.zip) |
+| 7.0.0.2 | full_preload | 70 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_TGRM-W30DM_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/01/v3/KbTSTUFFQIG_XszYqAXgfg/full/update_full_preload_TGRM-W30DM_all_cn_R3.zip) |
+
+### TGRM-W40 · TGRM-W40
+
+| 版本 | 包 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| 7.0.0.111(SP18) | full_base | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ab/v3/KcIU4R8uTr-J7QWyrcRmHQ/full/update_full_base.zip) |
+| 7.0.0.111 | full_cust | 11 KB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_cust_TGRM-W40_all_cn.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/76/v3/qqg66EEBTGie0AmaJdnXdg/full/update_full_cust_TGRM-W40_all_cn.zip) |
+| 7.0.0.2 | full_preload | 70 MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_TGRM-W40_all_cn_R3.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b3/v3/sCR7CSqcQa6_8_NGzU3NtA/full/update_full_preload_TGRM-W40_all_cn_R3.zip) |
 
 ### nova 12 · BLK-AL00;BLK-TL00
 

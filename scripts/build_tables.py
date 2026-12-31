@@ -123,6 +123,11 @@ def ordered_models(models):
     return with_base, without
 
 
+def is_unknown(m):
+    """No marketing name: the name is just one of the device codes."""
+    return any(m['name'] == c for r in m['rows'] for c in r['model'].split(';'))
+
+
 def stats(rows):
     pt = {k: 0 for k in PT_ORDER}
     for r in rows:
@@ -140,15 +145,18 @@ def stats(rows):
             src['hmos2sweet'] += 1
         if 'hu60' in s:
             src['hu60'] += 1
-    return {'rows': len(rows), 'models': len({r['name'] for r in rows}),
+    unknown = len({r['name'] for r in rows if r['name'] in r['model'].split(';')})
+    return {'rows': len(rows), 'models': len({r['name'] for r in rows}), 'unknown': unknown,
             'base_models': len({r['name'] for r in rows if r['package_type'] == 'full_base'}),
             'base': pt['full_base'], 'cust': pt['full_cust'], 'preload': pt['full_preload'], 'src': src}
 
 
 def device_block_zh(with_base, without, st):
+    known = [m for m in with_base if not is_unknown(m)]
+    unknown = [m for m in with_base if is_unknown(m)]
     out = ['| 机型 | 型号代码 | 版本 | 大小 | 来源 | 直链 |',
            '|:--|:--|:--|--:|:--|:--|']
-    for m in with_base:
+    for m in known:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
         code = '<br>'.join(f'`{r["model"]}`' for r in rows)
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
@@ -156,6 +164,18 @@ def device_block_zh(with_base, without, st):
         src = '<br>'.join(source_md(r['source']) for r in rows)
         link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
         out.append(f"| {m['name']} | {code} | {ver} | {size} | {src} | {link} |")
+    if unknown:
+        out += ['', f'### 未命名机型（{len(unknown)} 个）', '',
+                '下面这些设备代码在 FirmwareFetcher 里没有营销名，查不到对应机型，单列在这里；代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。', '',
+                '| 型号代码 | 版本 | 大小 | 来源 | 直链 |', '|:--|:--|--:|:--|:--|']
+        for m in unknown:
+            rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+            code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+            ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
+            size = '<br>'.join(human_size(r['size']) for r in rows)
+            src = '<br>'.join(source_md(r['source']) for r in rows)
+            link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
+            out.append(f"| {code} | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### 只有 cust / preload 包（{len(without)} 个机型）', '',
                 '| 机型 | 型号代码 | 已有包 |', '|:--|:--|:--|']
@@ -168,9 +188,11 @@ def device_block_zh(with_base, without, st):
 
 
 def device_block_en(with_base, without, st):
+    known = [m for m in with_base if not is_unknown(m)]
+    unknown = [m for m in with_base if is_unknown(m)]
     out = ['| Model | Code | Version | Size | Source | Link |',
            '|:--|:--|:--|--:|:--|:--|']
-    for m in with_base:
+    for m in known:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
         code = '<br>'.join(f'`{r["model"]}`' for r in rows)
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
@@ -178,6 +200,18 @@ def device_block_en(with_base, without, st):
         src = '<br>'.join(source_md(r['source']) for r in rows)
         link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
         out.append(f"| {m['name']} | {code} | {ver} | {size} | {src} | {link} |")
+    if unknown:
+        out += ['', f'### Unnamed models ({len(unknown)})', '',
+                'FirmwareFetcher has no marketing name for these device codes yet. Each code matches `deviceModel` in the package\'s `packageinfo.mbn`.', '',
+                '| Code | Version | Size | Source | Link |', '|:--|:--|--:|:--|:--|']
+        for m in unknown:
+            rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+            code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+            ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
+            size = '<br>'.join(human_size(r['size']) for r in rows)
+            src = '<br>'.join(source_md(r['source']) for r in rows)
+            link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
+            out.append(f"| {code} | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### Models with cust / preload packages only ({len(without)})', '',
                 '| Model | Code | Packages |', '|:--|:--|:--|']
@@ -239,10 +273,12 @@ def main():
     print('wrote', os.path.relpath(TABLE, ROOT), len(table), 'bytes')
 
     s = st['src']
-    stats_zh = (f"{st['rows']} 条直链 · {st['models']} 个机型 · "
-                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
-    stats_en = (f"{st['rows']} links · {st['models']} models · "
-                f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
+    stats_zh = (f"{st['rows']} 条直链 · {st['models']} 个机型"
+                + (f"（其中 {st['unknown']} 个未命名）" if st.get('unknown') else "")
+                + f" · full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
+    stats_en = (f"{st['rows']} links · {st['models']} models"
+                + (f" ({st['unknown']} unnamed)" if st.get('unknown') else "")
+                + f" · full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']}")
 
     blocks = {'README.md': (device_block_zh(with_base, without, st), stats_zh),
               'README.en.md': (device_block_en(with_base, without, st), stats_en)}

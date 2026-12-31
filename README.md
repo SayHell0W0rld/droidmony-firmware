@@ -7,7 +7,7 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 固件文件本身不在仓库里，只存链接和元数据。每条链接只做过 HTTP Range 校验，不是完整下载验证，见[免责声明](#免责声明)。
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](LICENSE)
-[![links](https://img.shields.io/badge/links-400%20range--checked-brightgreen.svg)](firmware.json)
+[![links](https://img.shields.io/badge/links-434%20range--checked-brightgreen.svg)](firmware.json)
 [![for Droidmony](https://img.shields.io/badge/for-Droidmony-purple.svg)](https://github.com/NarYuki/Droidmony)
 
 ## 目录
@@ -106,12 +106,31 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 | 畅享 100 Pro Max / 麦芒 50 | `YEW-AL90;YEW-AL90C` | 7.0.0.111(SP20) | 8.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/95/v3/P9VHJvLAQC6e4jV8pf76Lw/full/update_full_base.zip) |
 | 畅享 70X | `BRE-AL80A`<br>`BRE-AL80` | 7.0.0.130(SP6)<br>7.0.0.130(SP6) | 7.1 GB<br>7.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top)<br>[FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/08/v3/s6XJCnXuRcKSMTZTd1AZLw/full/update_full_base.zip)<br>[update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ba/v3/zcm1Alu6S3WXsC3zveb8Cg/full/update_full_base.zip) |
 | 畅享 90 Pro Max | `CHZ-AL00;CHZ-AL80` | 7.0.0.130(SP6) | 7.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/80/v3/Dl4pybRRQfyy4BMKaE9C3w/full/update_full_base.zip) |
+
+### 未命名机型（10 个）
+
+下面这些设备代码在 FirmwareFetcher 里没有营销名，查不到对应机型，单列在这里；代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。
+
+| 型号代码 | 版本 | 大小 | 来源 | 直链 |
+|:--|:--|--:|:--|:--|
+| `ADE-AL10` | 7.0.0.130(SP6) | 6.6 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/58/v3/3aO4z1H7RYmDO1fi6otHXg/full/update_full_base.zip) |
+| `ADL-AL00` | 7.0.0.130(SP6) | 6.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/cb/v3/UTe7v-KGSYK95FKAHQUK4A/full/update_full_base.zip) |
+| `ASTN-W10` | 7.0.0.130(SP16) | 9.5 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/55/v3/0tzUANeAQcSGs_pZayGABA/full/update_full_base.zip) |
+| `BKYM-W10;BKYM-W00` | 7.0.0.111(SP16) | 6.2 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/d4/v3/zuYzmIWzSEy7oJqj3ekx1g/full/update_full_base.zip) |
+| `BKYM-W20;BKYM-W21` | 7.0.0.111(SP16) | 6.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/Tg9LrR5_T22gPclfeHkb_w/full/update_full_base.zip) |
+| `JDY-AL50;JDY-AL60;JDY-TL70;JDY-AL10;JDY-AL20;JDY-TL30;JDY-AL40` | 7.0.0.130(SP6) | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ff/v3/_xDgSMYiT3qOUlSJmyJA6A/full/update_full_base.zip) |
+| `JDY-AL80` | 7.0.0.130(SP6) | 7.7 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ba/v3/Ne_sw9zTTxKIQO1E-tFwJQ/full/update_full_base.zip) |
+| `SUPN-AL91` | 7.0.0.136(SP9) | 12.4 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/94/v3/1HqlmbIsTQ-73YYmz_PwQg/full/update_full_base.zip) |
+| `TGRM-W30;TGRM-W30DM` | 7.0.0.111(SP18) | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f6/v3/OdAUDyYmRjqkd2tbVFiogg/full/update_full_base.zip) |
+| `TGRM-W40` | 7.0.0.111(SP18) | 6.1 GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/ab/v3/KcIU4R8uTr-J7QWyrcRmHQ/full/update_full_base.zip) |
 <!-- DEVICES:END -->
 
 表里是 `full_base`，建容器用的完整包。同一机型的 `full_cust`、`full_preload` 在 [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md) 对应小节里。
 
+没有营销名的 10 个设备代码单列在下面的[未命名机型](#未命名机型)表里，代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。
+
 <!-- STATS:BEGIN -->
-400 条直链 · 80 个机型 · full_base 123 / full_cust 139 / full_preload 138
+434 条直链 · 90 个机型（其中 10 个未命名） · full_base 133 / full_cust 151 / full_preload 150
 <!-- STATS:END -->
 
 ## 使用方法
@@ -140,7 +159,7 @@ https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/{xx}/v3/{toke
 | `{token}` | 22 位 base64url，约 128 bit，枚举不出来 |
 | `{file}` | `update_full_base.zip` / `update_full_cust_*.zip` / `update_full_preload_*.zip` |
 
-同一目录下还有 `filelist.xml`，里面有包名、`sha256`、`size`，以及 `<vendorInfo>`、`<cloudRomInfo>`、`<osCompatibleVersion>` 这些字段。400 条链接的 `filelist.xml` 都实测存在。
+同一目录下还有 `filelist.xml`，里面有包名、`sha256`、`size`，以及 `<vendorInfo>`、`<cloudRomInfo>`、`<osCompatibleVersion>` 这些字段。434 条链接的 `filelist.xml` 都实测存在。
 
 更多字段见 [docs/URL_ANALYSIS.md](docs/URL_ANALYSIS.md)。
 
@@ -199,7 +218,7 @@ python scripts\verify.py --url "https://..."
 
 | 来源 | 条数 | 说明 |
 |---|---:|---|
-| [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | 349 | ljlvink 的华为固件库（[ljlvink/FirmwareFetcher](https://github.com/ljlvink/FirmwareFetcher)）。从它的公开 API 取每个设备代码最新一条带 `update_full_base.zip` 的 NEXT 记录；`sha256`、`size` 取自同目录 `filelist.xml` |
+| [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | 383 | ljlvink 的华为固件库（[ljlvink/FirmwareFetcher](https://github.com/ljlvink/FirmwareFetcher)）。从它的公开 API 取每个设备代码最新一条带 `update_full_base.zip` 的 NEXT 记录；`sha256`、`size` 取自同目录 `filelist.xml` |
 | [hisweet.pro](https://hisweet.pro) | 20 | 公开固件索引，每条带 `rom.php?id=N` 索引页 |
 | [酷安](https://www.coolapk.com) | 34 | 酷安用户分享的固件帖（附帖子链接）；2 条原帖未记 |
 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 5 | `Firmware.kt` 内置 offers，PR [#133](https://github.com/NarYuki/Droidmony/pull/133) / [#134](https://github.com/NarYuki/Droidmony/pull/134) |

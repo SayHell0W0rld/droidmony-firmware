@@ -9,7 +9,7 @@ https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/{xx}/v3/{toke
 | 段 | 说明 |
 |---|---|
 | `pub_13` | 发布根路径 |
-| `HWHOTA_hota_900_9` | HarmonyOS NEXT 包的固件族，目前 400 条都在这一族 |
+| `HWHOTA_hota_900_9` | HarmonyOS NEXT 包的固件族，目前 434 条都在这一族 |
 | `{xx}` | 2 位十六进制分桶，跟机型无关 |
 | `{token}` | 22 位 base64url，约 128 bit |
 | `{file}` | `update_full_base.zip` / `update_full_cust_*.zip` / `update_full_preload_*.zip` |
@@ -21,7 +21,7 @@ https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/{xx}/v3/{toke
 | `filelist.xml` | `<files>` 包名 / `sha256` / `size`；`<vendorInfo>`；`<cloudRomInfo>`；`<osCompatibleVersion>` |
 | `update_package_info.zip` | 安装信息包，只有部分包有 |
 
-400 条链接同目录的 `filelist.xml` 全部实测存在（400/400，HTTP 206）。
+434 条链接同目录的 `filelist.xml` 全部实测存在（434/434，HTTP 206）。
 
 `filelist.xml` 片段：
 
