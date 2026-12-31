@@ -52,16 +52,17 @@ def is_next(version):
 
 
 def human_size(n):
-    # 1024-based, same as Windows Explorer / phone file managers
+    # 1024-based, same as Windows Explorer / phone file managers.
+    # &nbsp; keeps "14.5 GB" on one line so table columns stay aligned.
     if not n:
         return '—'
     gb = n / 1024 ** 3
     if gb >= 1:
-        return f'{gb:.1f} GB'
+        return f'{gb:.1f}&nbsp;GB'
     mb = n / 1024 ** 2
     if mb >= 1:
-        return f'{mb:.0f} MB'
-    return f'{n / 1024:.0f} KB'
+        return f'{mb:.0f}&nbsp;MB'
+    return f'{n / 1024:.0f}&nbsp;KB'
 
 
 def source_md(s):
@@ -70,20 +71,20 @@ def source_md(s):
     for part in (p.strip() for p in s.split(';') if p.strip()):
         if part.startswith('hisweet.pro/rom.php?id='):
             n = part.rsplit('=', 1)[1]
-            out.append(f'[hisweet #{n}](https://{part})')
+            out.append(f'[hisweet&nbsp;#{n}](https://{part})')
         elif part == 'NarYuki/Droidmony Firmware.kt':
-            out.append(f'[Droidmony Firmware.kt]({DROIDMONY_FILE})')
+            out.append(f'[Droidmony&nbsp;Firmware.kt]({DROIDMONY_FILE})')
         elif part.startswith('NarYuki/Droidmony PR #'):
             n = part.rsplit('#', 1)[1]
-            out.append(f'[Droidmony PR #{n}](https://github.com/NarYuki/Droidmony/pull/{n})')
+            out.append(f'[Droidmony&nbsp;PR&nbsp;#{n}](https://github.com/NarYuki/Droidmony/pull/{n})')
         elif part.startswith('tsryzenstech/hmos2sweet'):
             out.append(f'[hmos2sweet]({HMOS2SWEET})')
         elif part.startswith('hu60.cn/q.php/bbs.topic.'):
             n = part.split('.')[-2]
-            out.append(f'[hu60 #{n}](https://{part})')
+            out.append(f'[hu60&nbsp;#{n}](https://{part})')
         elif part.startswith('coolapk.com/feed/'):
             n = part.rsplit('/', 1)[1]
-            out.append(f'[酷安 #{n}](https://{part})')
+            out.append(f'[酷安&nbsp;#{n}](https://{part})')
         elif part == 'firmwarefetcher.ljlvink.top':
             out.append('[FirmwareFetcher](https://firmwarefetcher.ljlvink.top)')
         else:
