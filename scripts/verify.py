@@ -37,25 +37,31 @@ def probe(url: str):
 
 def parse_update_info(url: str):
     """Read packageinfo.mbn + VERSION.mbn from remote zip using tiny HTTP Range reads."""
-    req0 = urllib.request.Request(normalize(url), headers={'Range': 'bytes=-1048576', 'Accept-Encoding': 'identity'})
-    with urllib.request.urlopen(req0, timeout=30, context=CTX) as r:
-        tail = r.read()
-        cr = r.headers.get('Content-Range', '')
-    total = int(cr.rsplit('/', 1)[1]) if '/' in cr else None
-    e = len(tail) - 22
-    while e >= 0 and tail[e:e + 4] != b'PK\x05\x06':
-        e -= 1
-    if e < 0:
-        return {}
-    cd_size = int.from_bytes(tail[e + 12:e + 16], 'little')
-    cd_off = int.from_bytes(tail[e + 16:e + 20], 'little')
-    if cd_off == 0xffffffff:
-        z = tail.rfind(b'PK\x06\x06')
-        cd_off = int.from_bytes(tail[z + 48:z + 56], 'little')
-        cd_size = int.from_bytes(tail[z + 40:z + 48], 'little')
-    tail_start = total - len(tail) if total else 0
-    off = cd_off - tail_start
-    if off < 0 or off + cd_size > len(tail):
+    for tail_size in (65536, 1048576):
+        req0 = urllib.request.Request(normalize(url), headers={'Range': f'bytes=-{tail_size}', 'Accept-Encoding': 'identity'})
+        with urllib.request.urlopen(req0, timeout=30, context=CTX) as r:
+            tail = r.read()
+            cr = r.headers.get('Content-Range', '')
+        total = int(cr.rsplit('/', 1)[1]) if '/' in cr else None
+        e = len(tail) - 22
+        while e >= 0 and tail[e:e + 4] != b'PK\x05\x06':
+            e -= 1
+        if e < 0:
+            continue
+        cd_size = int.from_bytes(tail[e + 12:e + 16], 'little')
+        cd_off = int.from_bytes(tail[e + 16:e + 20], 'little')
+        if cd_off == 0xffffffff:
+            z = tail.rfind(b'PK\x06\x06')
+            if z < 0:
+                continue
+            cd_off = int.from_bytes(tail[z + 48:z + 56], 'little')
+            cd_size = int.from_bytes(tail[z + 40:z + 48], 'little')
+        tail_start = total - len(tail) if total else 0
+        off = cd_off - tail_start
+        if off < 0 or off + cd_size > len(tail):
+            continue
+        break
+    else:
         return {}
     out = {}
     p = 0
