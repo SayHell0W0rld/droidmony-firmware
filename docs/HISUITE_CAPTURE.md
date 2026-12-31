@@ -29,6 +29,7 @@ python scripts\parse_capture.py capture_hisuite.log
 ```
 
 4. 按 `firmware.json` 的字段把新链接加进去，跑 `python scripts\verify.py` 和 `python scripts\build_tables.py`
+5. 或者直接开 issue（New issue → 提交固件直链），CI 会自动校验
 
 ## 为什么不用系统代理
 

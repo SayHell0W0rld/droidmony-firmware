@@ -1,22 +1,12 @@
 # 参与
 
-## 提交一条固件直链
+## 提交固件直链
 
-点 **New issue → 提交固件直链**，按表单填：
+用你自己的华为设备抓（HiSuite + Frida，步骤见 README 的「采集步骤」或 [docs/HISUITE_CAPTURE.md](docs/HISUITE_CAPTURE.md)），然后开 issue：**New issue → 提交固件直链**。
 
-- 机型名、型号代码
-- 版本（不确定可以不填）
-- 包类型：`full_base` / `full_cust` / `full_preload` / 不确定
-- 固件直链（完整 URL，一条一行）
-- 来源（链接优先）
+表单里填：型号代码、机型名、版本、包类型、固件直链、来源。只收 HarmonyOS NEXT（5.0 起）的包，域名要属于 `dbankcdn.com` / `dbankcdn.cn` / `hicloud.com` / `huawei.com`。
 
-只收 HarmonyOS NEXT（5.0 起）的包，域名必须是 `dbankcdn.com` / `dbankcdn.cn` / `hicloud.com` / `huawei.com`。
-
-提交前可以自己先验：
-
-```powershell
-python scripts\verify.py --url "https://..."
-```
+提交后 CI 会自动校验 issue 里的链接，并把结果回帖。
 
 ## 直接改数据（PR）
 

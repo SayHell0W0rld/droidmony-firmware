@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        只收 HarmonyOS NEXT（5.0 起）的包。提交前可以自己先验一下：
-        `python scripts\verify.py --url "<链接>"`
+        只收 HarmonyOS NEXT（5.0 起）的包。提交后 CI 会自动校验这里贴的链接，结果回在 issue 下面。
+        想自己先验：`python scripts\verify.py --url "<链接>"`
   - type: input
     id: model
     attributes:

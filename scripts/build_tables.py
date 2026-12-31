@@ -77,6 +77,9 @@ def source_md(s):
             out.append(f'[Droidmony PR #{n}](https://github.com/NarYuki/Droidmony/pull/{n})')
         elif part.startswith('tsryzenstech/hmos2sweet'):
             out.append(f'[hmos2sweet]({HMOS2SWEET})')
+        elif part.startswith('hu60.cn/q.php/bbs.topic.'):
+            n = part.split('.')[-2]
+            out.append(f'[hu60 #{n}](https://{part})')
         else:
             out.append(part)   # 酷安
     return ' · '.join(out)
@@ -111,7 +114,7 @@ def stats(rows):
     pt = {k: 0 for k in PT_ORDER}
     for r in rows:
         pt[r['package_type']] = pt.get(r['package_type'], 0) + 1
-    src = {'酷安': 0, 'hisweet': 0, 'droidmony': 0, 'hmos2sweet': 0}
+    src = {'酷安': 0, 'hisweet': 0, 'droidmony': 0, 'hmos2sweet': 0, 'hu60': 0}
     for r in rows:
         s = r['source']
         if '酷安' in s:
@@ -122,19 +125,23 @@ def stats(rows):
             src['droidmony'] += 1
         if 'hmos2sweet' in s:
             src['hmos2sweet'] += 1
+        if 'hu60' in s:
+            src['hu60'] += 1
     return {'rows': len(rows), 'models': len({r['model'] for r in rows}),
             'base_models': len({r['model'] for r in rows if r['package_type'] == 'full_base'}),
             'base': pt['full_base'], 'cust': pt['full_cust'], 'preload': pt['full_preload'], 'src': src}
 
 
 def device_block_zh(with_base, without, st):
-    out = ['| 机型 | 型号代码 | 系统 | 版本 | 大小 | 来源 | 直链 |',
-           '|:--|:--|:--|:--|--:|:--|:--|']
+    out = ['| 机型 | 型号代码 | 版本 | 大小 | 来源 | 直链 |',
+           '|:--|:--|:--|--:|:--|:--|']
     for m in with_base:
-        for r in sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True):
-            fam, disp, _ = parse_version(r['version'])
-            out.append(f"| {m['name']} | `{m['code']}` | {fam} | {disp} | {human_size(r['size'])} | "
-                       f"{source_md(r['source'])} | [update_full_base.zip]({r['url']}) |")
+        rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+        ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
+        size = '<br>'.join(human_size(r['size']) for r in rows)
+        src = '<br>'.join(source_md(r['source']) for r in rows)
+        link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
+        out.append(f"| {m['name']} | `{m['code']}` | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### 只有 cust / preload 包（{len(without)} 个机型）', '',
                 '| 机型 | 型号代码 | 已有包 |', '|:--|:--|:--|']
@@ -147,13 +154,15 @@ def device_block_zh(with_base, without, st):
 
 
 def device_block_en(with_base, without, st):
-    out = ['| Model | Code | OS | Version | Size | Source | Link |',
-           '|:--|:--|:--|:--|--:|:--|:--|']
+    out = ['| Model | Code | Version | Size | Source | Link |',
+           '|:--|:--|:--|--:|:--|:--|']
     for m in with_base:
-        for r in sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True):
-            fam, disp, _ = parse_version(r['version'])
-            out.append(f"| {m['name']} | `{m['code']}` | {fam} | {disp} | {human_size(r['size'])} | "
-                       f"{source_md(r['source'])} | [update_full_base.zip]({r['url']}) |")
+        rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
+        ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
+        size = '<br>'.join(human_size(r['size']) for r in rows)
+        src = '<br>'.join(source_md(r['source']) for r in rows)
+        link = '<br>'.join(f'[update_full_base.zip]({r["url"]})' for r in rows)
+        out.append(f"| {m['name']} | `{m['code']}` | {ver} | {size} | {src} | {link} |")
     if without:
         out += ['', f'### Models with cust / preload packages only ({len(without)})', '',
                 '| Model | Code | Packages |', '|:--|:--|:--|']
@@ -216,10 +225,10 @@ def main():
     s = st['src']
     stats_zh = (f"{st['rows']} 条直链 · {st['models']} 个机型 · "
                 f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']} · "
-                f"来源：hisweet.pro {s['hisweet']}、酷安 {s['酷安']}、Droidmony {s['droidmony']}、hmos2sweet {s['hmos2sweet']}")
+                f"来源：hisweet.pro {s['hisweet']}、酷安 {s['酷安']}、Droidmony {s['droidmony']}、hmos2sweet {s['hmos2sweet']}、hu60 {s['hu60']}")
     stats_en = (f"{st['rows']} links · {st['models']} models · "
                 f"full_base {st['base']} / full_cust {st['cust']} / full_preload {st['preload']} · "
-                f"sources: hisweet.pro {s['hisweet']}, Coolapk {s['酷安']}, Droidmony {s['droidmony']}, hmos2sweet {s['hmos2sweet']}")
+                f"sources: hisweet.pro {s['hisweet']}, Coolapk {s['酷安']}, Droidmony {s['droidmony']}, hmos2sweet {s['hmos2sweet']}, hu60 {s['hu60']}")
 
     blocks = {'README.md': (device_block_zh(with_base, without, st), stats_zh),
               'README.en.md': (device_block_en(with_base, without, st), stats_en)}
