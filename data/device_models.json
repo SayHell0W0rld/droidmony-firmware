@@ -1,0 +1,476 @@
+[
+  {
+    "model": "CLS-AL00",
+    "name": "Mate 70",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "CLS-AL30",
+    "name": "Mate 70",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PLR-AL00",
+    "name": "Mate 70 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PLR-AL30",
+    "name": "Mate 70 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PLR-AL50",
+    "name": "Mate 70 Pro",
+    "variant": "优享版",
+    "category": "phone"
+  },
+  {
+    "model": "PLA-AL10",
+    "name": "Mate 70 Pro+",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PLU-AL10",
+    "name": "Mate 70 RS 非凡大师",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "SUP-AL90",
+    "name": "Mate 70 Air",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "VYG-AL00",
+    "name": "Mate 80",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "VYG-AL30",
+    "name": "Mate 80",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "SGT-AL50",
+    "name": "Mate 80 Pro",
+    "variant": "麒麟 9030",
+    "category": "phone"
+  },
+  {
+    "model": "SGT-AL00",
+    "name": "Mate 80 Pro",
+    "variant": "麒麟 9030 Pro",
+    "category": "phone"
+  },
+  {
+    "model": "SGT-AL10",
+    "name": "Mate 80 Pro Max",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "SGT-AL10",
+    "name": "Mate 80 Pro Max",
+    "variant": "风驰版",
+    "category": "phone"
+  },
+  {
+    "model": "SGU-AL10",
+    "name": "Mate 80 RS 非凡大师",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "ICL-AL10",
+    "name": "Mate X6",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "ICL-AL20",
+    "name": "Mate X6",
+    "variant": "典藏版",
+    "category": "phone"
+  },
+  {
+    "model": "DEL-AL10",
+    "name": "Mate X7",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "DEL-AL20",
+    "name": "Mate X7",
+    "variant": "典藏版",
+    "category": "phone"
+  },
+  {
+    "model": "ADY-AL00",
+    "name": "Pura 70",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "ADY-AL10",
+    "name": "Pura 70",
+    "variant": "北斗卫星消息版",
+    "category": "phone"
+  },
+  {
+    "model": "HBN-AL00",
+    "name": "Pura 70 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HBN-AL10",
+    "name": "Pura 70 Pro+",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HBN-AL80",
+    "name": "Pura 70 Pro+",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HBP-AL00",
+    "name": "Pura 70 Ultra",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HED-AL00",
+    "name": "Pura 80",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "LMR-AL00",
+    "name": "Pura 80 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "LMR-AL10",
+    "name": "Pura 80 Pro+",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "LMR-AL10",
+    "name": "Pura 80 Ultra",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "VDE-AL00",
+    "name": "Pura X",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "VDE-AL10",
+    "name": "Pura X",
+    "variant": "典藏版",
+    "category": "phone"
+  },
+  {
+    "model": "HOP-AL00",
+    "name": "Pura X Max",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HOP-AL10",
+    "name": "Pura X Max",
+    "variant": "典藏版",
+    "category": "phone"
+  },
+  {
+    "model": "VOL-AL00",
+    "name": "Pura X View",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PLR-L29",
+    "name": "Mate 70 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "SGT-LX9",
+    "name": "Mate 80 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "ICL-LX9",
+    "name": "Mate X6",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "DEL-LX9",
+    "name": "Mate X7",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "ADY-LX9",
+    "name": "Pura 70",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HBN-LX9",
+    "name": "Pura 70 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HBP-LX9",
+    "name": "Pura 70 Ultra",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "HED-LX9",
+    "name": "Pura 80",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "LMR-LX9",
+    "name": "Pura 80 Pro",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "LMU-LX9",
+    "name": "Pura 80 Ultra",
+    "variant": "",
+    "category": "phone"
+  },
+  {
+    "model": "PCE-W30",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "PCE-W40",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "Wi-Fi 版 (16GB+1TB)",
+    "category": "tablet"
+  },
+  {
+    "model": "PCE-AL30",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "SIM 卡版",
+    "category": "tablet"
+  },
+  {
+    "model": "PCE-AL40",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "典藏版 SIM 卡版",
+    "category": "tablet"
+  },
+  {
+    "model": "MRO-W00",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "MRO-W10",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "Wi-Fi 版 (16GB+1TB)",
+    "category": "tablet"
+  },
+  {
+    "model": "MRO-AL10",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "SIM 卡版 (16GB+1TB)",
+    "category": "tablet"
+  },
+  {
+    "model": "WEB-W00",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "2025 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "WEB-W10",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "2025 Wi-Fi 版 (16GB+1TB)",
+    "category": "tablet"
+  },
+  {
+    "model": "WEB-AL00",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "2025 典藏版 SIM 卡版",
+    "category": "tablet"
+  },
+  {
+    "model": "WEB-AL10",
+    "name": "MatePad Pro 13.2 英寸",
+    "variant": "2025 SIM 卡版",
+    "category": "tablet"
+  },
+  {
+    "model": "MRDI-W00",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "2025 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "MRDI-W10",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "2025 Wi-Fi 柔光版",
+    "category": "tablet"
+  },
+  {
+    "model": "MRDI-W20",
+    "name": "MatePad Pro 12.2 英寸",
+    "variant": "2025 Wi-Fi 柔光版 (16GB+1TB)",
+    "category": "tablet"
+  },
+  {
+    "model": "DBY2-W00",
+    "name": "MatePad Air",
+    "variant": "11.5 英寸 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "DBY2-AL00",
+    "name": "MatePad Air",
+    "variant": "11.5 英寸 LTE 版",
+    "category": "tablet"
+  },
+  {
+    "model": "BKY-W00",
+    "name": "MatePad Air",
+    "variant": "12 英寸 Wi-Fi 版 (8GB+256GB)",
+    "category": "tablet"
+  },
+  {
+    "model": "BKY-W10",
+    "name": "MatePad Air",
+    "variant": "12 英寸 Wi-Fi 版 (12GB+256GB)",
+    "category": "tablet"
+  },
+  {
+    "model": "BKY-W20",
+    "name": "MatePad Air",
+    "variant": "12 英寸 Wi-Fi 柔光版",
+    "category": "tablet"
+  },
+  {
+    "model": "BKY-W21",
+    "name": "MatePad Air",
+    "variant": "12 英寸 Wi-Fi 柔光版",
+    "category": "tablet"
+  },
+  {
+    "model": "LRT-W00",
+    "name": "MatePad Air",
+    "variant": "12 英寸 2025 Wi-Fi 版 (8GB+256GB)",
+    "category": "tablet"
+  },
+  {
+    "model": "LRT-W20",
+    "name": "MatePad Air",
+    "variant": "12 英寸 2025 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "LRT-W30",
+    "name": "MatePad Air",
+    "variant": "12 英寸 2025 Wi-Fi 柔光版",
+    "category": "tablet"
+  },
+  {
+    "model": "WKI-W00",
+    "name": "MatePad Air",
+    "variant": "12 英寸 2026 悦享款 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "WKI-W10",
+    "name": "MatePad Air",
+    "variant": "12 英寸 2026 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "AST-W00",
+    "name": "MatePad Air Z",
+    "variant": "12 英寸 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "AST-W10",
+    "name": "MatePad Air Z",
+    "variant": "12 英寸 Wi-Fi 柔光版",
+    "category": "tablet"
+  },
+  {
+    "model": "AST-W30",
+    "name": "MatePad Air Z",
+    "variant": "12 英寸 悦享款 Wi-Fi 版",
+    "category": "tablet"
+  },
+  {
+    "model": "DBY2-W09",
+    "name": "MatePad Air",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  },
+  {
+    "model": "DBY2-L09",
+    "name": "MatePad Air",
+    "variant": "LTE",
+    "category": "tablet"
+  },
+  {
+    "model": "WKI-W09",
+    "name": "MatePad Air 2026",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  },
+  {
+    "model": "PCE-W29",
+    "name": "MatePad Pro 13.2",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  },
+  {
+    "model": "WEB-W09",
+    "name": "MatePad Pro 13.2 2025",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  },
+  {
+    "model": "MRO-W09",
+    "name": "MatePad Pro 12.2",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  },
+  {
+    "model": "MRDI-W09",
+    "name": "MatePad Pro 12.2 2025",
+    "variant": "Wi-Fi",
+    "category": "tablet"
+  }
+]

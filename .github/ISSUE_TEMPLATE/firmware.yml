@@ -1,0 +1,62 @@
+name: 提交固件直链
+description: 给 HarmonyOS NEXT 固件表补一条直链（update_full_base.zip / cust / preload）
+title: "[固件] "
+labels: ["firmware-url"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只收 HarmonyOS NEXT（5.0 起）的包。提交前可以自己先验一下：
+        `python scripts\verify.py --url "<链接>"`
+  - type: input
+    id: model
+    attributes:
+      label: 型号代码
+      description: 「设置 → 关于手机 → 型号」里的那串；多个用 ; 隔开
+      placeholder: HBN-AL00;HBN-AL10;HBN-AL80
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 机型名
+      placeholder: Pura 70 Pro+
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 系统版本；不确定可以不填
+      placeholder: 7.0.0.130(SP6)
+  - type: dropdown
+    id: package_type
+    attributes:
+      label: 包类型
+      options:
+        - full_base
+        - full_cust
+        - full_preload
+        - 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: url
+    attributes:
+      label: 固件直链
+      description: 完整 URL，一条一行
+      placeholder: https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/.../update_full_base.zip
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 来源
+      description: 从哪看到的；能给链接就给链接
+      placeholder: https://hisweet.pro/rom.php?id=18
+  - type: textarea
+    id: notes
+    attributes:
+      label: 备注
+      description: 可选
