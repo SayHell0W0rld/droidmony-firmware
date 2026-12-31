@@ -95,19 +95,13 @@ def load():
     rows = json.load(open(DB, encoding='utf-8'))
     models = {}
     for r in rows:
-        m = models.setdefault(r['name'], {'name': r['name'], 'rows': []})
+        m = models.setdefault((r['name'], r['model']), {'name': r['name'], 'code': r['model'], 'rows': []})
         m['rows'].append(r)
     for m in models.values():
         m['rows'].sort(key=lambda r: (PT_ORDER.get(r['package_type'], 9),
                                        parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0),
                                        r['url']))
         m['bases'] = [r for r in m['rows'] if r['package_type'] == 'full_base']
-        codes = []
-        for r in m['rows']:
-            for c in r['model'].split(';'):
-                if c not in codes:
-                    codes.append(c)
-        m['code'] = ';'.join(codes)
         top = max(m['rows'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0))
         fam, disp, key = parse_version(top['version'])
         m['family'] = fam or '未标注版本'
@@ -158,7 +152,7 @@ def device_block_zh(with_base, without, st):
            '|:--|:--|:--|--:|:--|:--|']
     for m in known:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
-        code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+        code = f'`{m["code"]}`'
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
         size = '<br>'.join(human_size(r['size']) for r in rows)
         src = '<br>'.join(source_md(r['source']) for r in rows)
@@ -166,11 +160,11 @@ def device_block_zh(with_base, without, st):
         out.append(f"| {m['name']} | {code} | {ver} | {size} | {src} | {link} |")
     if unknown:
         out += ['', f'### 未命名机型（{len(unknown)} 个）', '',
-                '下面这些设备代码在 FirmwareFetcher 里没有营销名，查不到对应机型，单列在这里；代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。', '',
+                '下面这些设备代码在 FirmwareFetcher 里暂时没有营销名，查不到对应机型，单列在这里；代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。', '',
                 '| 型号代码 | 版本 | 大小 | 来源 | 直链 |', '|:--|:--|--:|:--|:--|']
         for m in unknown:
             rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
-            code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+            code = f'`{m["code"]}`'
             ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
             size = '<br>'.join(human_size(r['size']) for r in rows)
             src = '<br>'.join(source_md(r['source']) for r in rows)
@@ -194,7 +188,7 @@ def device_block_en(with_base, without, st):
            '|:--|:--|:--|--:|:--|:--|']
     for m in known:
         rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
-        code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+        code = f'`{m["code"]}`'
         ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
         size = '<br>'.join(human_size(r['size']) for r in rows)
         src = '<br>'.join(source_md(r['source']) for r in rows)
@@ -206,7 +200,7 @@ def device_block_en(with_base, without, st):
                 '| Code | Version | Size | Source | Link |', '|:--|:--|--:|:--|:--|']
         for m in unknown:
             rows = sorted(m['bases'], key=lambda r: parse_version(r['version'])[2] or (0, 0, 0, 0, 0, 0), reverse=True)
-            code = '<br>'.join(f'`{r["model"]}`' for r in rows)
+            code = f'`{m["code"]}`'
             ver = '<br>'.join(parse_version(r['version'])[1] for r in rows)
             size = '<br>'.join(human_size(r['size']) for r in rows)
             src = '<br>'.join(source_md(r['source']) for r in rows)
