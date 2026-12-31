@@ -156,6 +156,8 @@ FirmwareFetcher has no marketing name for these device codes yet. Each code matc
 
 The table lists `full_base`, the full package a container needs. `full_cust` and `full_preload` for the same model are in the matching section of [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md).
 
+The same version number can appear more than once: Huawei re-packages a version without changing its version string, so `sha256` and size differ. Each entry is verified; either works.
+
 The 10 device codes that have no marketing name in FirmwareFetcher yet are in the [Unnamed models](#unnamed-models) table below; each code matches `deviceModel` in the package's `packageinfo.mbn`.
 
 <!-- STATS:BEGIN -->

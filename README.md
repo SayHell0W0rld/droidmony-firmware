@@ -156,6 +156,8 @@ Droidmony 建容器要下载华为官方固件包（`update_full_base.zip`）。
 
 表里是 `full_base`，建容器用的完整包。同一机型的 `full_cust`、`full_preload` 在 [FIRMWARE_TABLE.md](FIRMWARE_TABLE.md) 对应小节里。
 
+同一个版本号可能出现两条或多条：华为会重新打包同一版本，包内版本串一样，但 `sha256` 和大小不同；每条都校验过，用哪条都行。
+
 暂时没有营销名的 10 个设备代码单列在下面的[未命名机型](#未命名机型)表里，代码和固件包内 `packageinfo.mbn` 的 `deviceModel` 一致。
 
 <!-- STATS:BEGIN -->
