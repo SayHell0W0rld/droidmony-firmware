@@ -2793,6 +2793,21 @@
     "brand": "huawei",
     "model": "ALN-AL00;ALN-AL80;ALN-AL10;ALN-AL10P",
     "name": "Mate 60 Pro",
+    "version": "6.0.0.12",
+    "package_type": "full_preload",
+    "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/fc/v3/Em3CcfpNSUy0k640ROy9Ag/full/update_full_preload_ALN-AL00_all_cn_R10.zip",
+    "source": "firmwarefetcher.ljlvink.top",
+    "captured_at": "2026-12-31",
+    "expires_at": null,
+    "size": 563871040,
+    "sha256": "ace0ab905fc9159cc5bdf36a0e03bbd8ad1b0a57dcf69d02fa9c89ce211bf4a3",
+    "etag": "\"5f1137e8235da2d00fd371a013eb2d5f-6\"",
+    "verified_version": "ALN-AL00-PRELOAD 206.0.0.12(C00R10)"
+  },
+  {
+    "brand": "huawei",
+    "model": "ALN-AL00;ALN-AL80;ALN-AL10;ALN-AL10P",
+    "name": "Mate 60 Pro",
     "version": "6.1.0.11",
     "package_type": "full_preload",
     "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/01/v3/T4jl96AxRv2HvF6g6q3POg/full/update_full_preload_ALN-AL10_all_cn_R5.zip",
@@ -3493,6 +3508,21 @@
     "sha256": "c42394653d2954d16b45d0bb40dfd5f99e95efb7c59d2283fb24b21d642d48f5",
     "etag": "\"b1ff756bd88fea2f157acbdea95dd3a0-6\"",
     "verified_version": "ALN-AL80-PRELOAD 207.0.0.3(C00R5)"
+  },
+  {
+    "brand": "huawei",
+    "model": "CLS-AL00;CLS-AL30",
+    "name": "Mate 70",
+    "version": "5.0.0.123(SP19)",
+    "package_type": "full_base",
+    "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/mxTyJaXuRJmakX7rzO772g/full/update_full_base.zip",
+    "source": "coolapk.com/feed/62606983",
+    "captured_at": "2027-01-01",
+    "expires_at": null,
+    "size": 5555194990,
+    "sha256": "7420d745d42ba1f0079b59421cf9b57030f136bb83722d33628f2405425d49dc",
+    "etag": "\"e64a05fd10ade4e723a0df55e734a6ba-53\"",
+    "verified_version": "CLS-LGRP1-CHN 205.0.0.123(SP19)"
   },
   {
     "brand": "huawei",
@@ -4528,6 +4558,21 @@
     "sha256": "2e2d5fbcba3d42b7f48b4e98b117fb20789806821754146dcb0dc439992417d4",
     "etag": "\"6f2c1a391427b0a6390464434feeedf7-16\"",
     "verified_version": "SUP-AL90A-PRELOAD 207.0.0.3(C00R3)"
+  },
+  {
+    "brand": "huawei",
+    "model": "PLR-AL00;PLR-AL30",
+    "name": "Mate 70 Pro",
+    "version": "5.0.0.123(SP19)",
+    "package_type": "full_base",
+    "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f4/v3/18JvehOXQIm7uaf4r1UA3A/full/update_full_base.zip",
+    "source": "coolapk.com/feed/62606983",
+    "captured_at": "2027-01-01",
+    "expires_at": null,
+    "size": 7726077454,
+    "sha256": "1a14a3df0e6b237226980a6ee06bc55e067350bff7292bd37289eb1e36f7abcd",
+    "etag": "\"947ff4192be84f29abfc66f334dd6ffc-74\"",
+    "verified_version": "PLR-LGRP1-CHN 205.0.0.123(SP19)"
   },
   {
     "brand": "huawei",
@@ -6013,6 +6058,21 @@
     "sha256": "7a94ee7bb778e8640bbf46f763cb92e0d97fa6012f3eb4c734658665061800a8",
     "etag": "\"7dd756956caaa03fd83976d8b8d4514c-6\"",
     "verified_version": "PLA-AL10-PRELOAD 207.0.0.3(C00R7)"
+  },
+  {
+    "brand": "huawei",
+    "model": "PLU-AL10",
+    "name": "Mate 70 RS 非凡大师",
+    "version": "5.0.0.123(SP19)",
+    "package_type": "full_base",
+    "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/a1/v3/-WXkgDCBTuiCJLzGJV0_NQ/full/update_full_base.zip",
+    "source": "coolapk.com/feed/62606983",
+    "captured_at": "2027-01-01",
+    "expires_at": null,
+    "size": 7695646598,
+    "sha256": "b2c972f56f030e6488bf595f2ebb8340b1fe676725d090150bf07cc37a99fa2d",
+    "etag": "\"9c1d20a00e08a08b0d90e2b4aeabd1d8-74\"",
+    "verified_version": "PLU-LGRP1-CHN 205.0.0.123(SP19)"
   },
   {
     "brand": "huawei",
@@ -9403,6 +9463,21 @@
     "sha256": "0769004d2a0a71892b0ebdb471d67e6e00033660d549aab0dbb5ddbf63aee207",
     "etag": "\"31974d83b47cdeaaa949dba2b1e290f5-6\"",
     "verified_version": "ALT-AL10-PRELOAD 207.0.0.2(C00R6)"
+  },
+  {
+    "brand": "huawei",
+    "model": "ICL-AL10;ICL-AL20;ICL-AL30",
+    "name": "Mate X6",
+    "version": "5.0.0.123(SP19)",
+    "package_type": "full_base",
+    "url": "https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/40/v3/_QhR8WC1SsuLapM1JQGg1w/full/update_full_base.zip",
+    "source": "coolapk.com/feed/62606983",
+    "captured_at": "2027-01-01",
+    "expires_at": null,
+    "size": 7850036430,
+    "sha256": "1f2394c3e05cca285b274508207eb8fd04dea3584ba27d075394ce9c8e711665",
+    "etag": "\"b3820c505d073d6ccbd3b7e181f2b96c-75\"",
+    "verified_version": "ICL-LGRP1-CHN 205.0.0.123(SP19)"
   },
   {
     "brand": "huawei",

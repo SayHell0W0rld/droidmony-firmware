@@ -1,6 +1,6 @@
 # 固件总表
 
-2042 条直链，90 个机型：669 个 `full_base`、725 个 `full_cust`、648 个 `full_preload`。
+2047 条直链，90 个机型：673 个 `full_base`、725 个 `full_cust`、649 个 `full_preload`。
 
 本文件由 `scripts/build_tables.py` 从 [`firmware.json`](firmware.json) 生成，不要手改。
 
@@ -238,6 +238,7 @@
 | 6.0.0.12 | full_preload | 473&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL10P_porsche_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/66/v3/50E87C9lRwKZkL79seaawg/full/update_full_preload_ALN-AL10P_porsche_cn_R4.zip) |
 | 6.0.0.12 | full_preload | 473&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL10_all_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/87/v3/rxMmORteSSKwmqyII3dAkQ/full/update_full_preload_ALN-AL10_all_cn_R4.zip) |
 | 6.0.0.12 | full_preload | 473&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL80_all_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/e5/v3/P6ZGOyUgRDisQuiLx1D09g/full/update_full_preload_ALN-AL80_all_cn_R4.zip) |
+| 6.0.0.12 | full_preload | 538&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL00_all_cn_R10.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/fc/v3/Em3CcfpNSUy0k640ROy9Ag/full/update_full_preload_ALN-AL00_all_cn_R10.zip) |
 | 6.1.0.11 | full_preload | 544&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL10_all_cn_R5.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/01/v3/T4jl96AxRv2HvF6g6q3POg/full/update_full_preload_ALN-AL10_all_cn_R5.zip) |
 | 6.1.0.11 | full_preload | 544&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL10P_porsche_cn_R8.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/02/v3/RjyjGnXkSs2a1ucpVU6Gxg/full/update_full_preload_ALN-AL10P_porsche_cn_R8.zip) |
 | 6.1.0.11 | full_preload | 561&nbsp;MB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_preload_ALN-AL00_all_cn_R4.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1b/v3/TE17RLiHTZyGMAvSnKT-qA/full/update_full_preload_ALN-AL00_all_cn_R4.zip) |
@@ -290,6 +291,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
+| 5.0.0.123(SP19) | full_base | 5.2&nbsp;GB | [酷安&nbsp;#62606983](https://coolapk.com/feed/62606983) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/22/v3/mxTyJaXuRJmakX7rzO772g/full/update_full_base.zip) |
 | 5.0.1.120(SP3) | full_base | 5.4&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/85/v3/QdI22wNQQTSg0V_oLef3CQ/full/update_full_base.zip) |
 | 5.0.1.130(SP8) | full_base | 5.4&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/8d/v3/Pf_nYpTWQiqdEllzd-SKtA/full/update_full_base.zip) |
 | 5.1.0.128(SP5) | full_base | 6.4&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/1d/v3/8nJvZlN9RfidH1F_q5N9cA/full/update_full_base.zip) |
@@ -374,6 +376,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
+| 5.0.0.123(SP19) | full_base | 7.2&nbsp;GB | [酷安&nbsp;#62606983](https://coolapk.com/feed/62606983) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f4/v3/18JvehOXQIm7uaf4r1UA3A/full/update_full_base.zip) |
 | 5.0.1.130(SP8) | full_base | 8.0&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/9a/v3/WQ1EctxMRK2VaSIiZSr6GA/full/update_full_base.zip) |
 | 5.1.0.150(SP10) | full_base | 8.9&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/f6/v3/9vctBeF3SYiH5GUMSP8xUA/full/update_full_base.zip) |
 | 5.1.0.150(SP15) | full_base | 8.9&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/c7/v3/o_bs8MLIScOiz__C01JNeA/full/update_full_base.zip) |
@@ -473,6 +476,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
+| 5.0.0.123(SP19) | full_base | 7.2&nbsp;GB | [酷安&nbsp;#62606983](https://coolapk.com/feed/62606983) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/a1/v3/-WXkgDCBTuiCJLzGJV0_NQ/full/update_full_base.zip) |
 | 5.0.1.120(SP3) | full_base | 7.4&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/b1/v3/bpo9EmcqQj2lBGcc2C2hsw/full/update_full_base.zip) |
 | 5.1.0.150(SP10) | full_base | 8.9&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/e5/v3/GopgX-TERy2P9BV_c_IozA/full/update_full_base.zip) |
 | 5.1.0.150(SP15) | full_base | 8.9&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/0c/v3/yFaIWTKWQzSmjIRkrPnI-g/full/update_full_base.zip) |
@@ -755,6 +759,7 @@
 
 | 版本 | 包 | 大小 | 来源 | 直链 |
 |:--|:--|--:|:--|:--|
+| 5.0.0.123(SP19) | full_base | 7.3&nbsp;GB | [酷安&nbsp;#62606983](https://coolapk.com/feed/62606983) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/40/v3/_QhR8WC1SsuLapM1JQGg1w/full/update_full_base.zip) |
 | 5.0.0.130(SP8) | full_base | 7.5&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/76/v3/Bjt1ZRXZTdaEsm5c8jI1Fg/full/update_full_base.zip) |
 | 5.1.0.128(SP5) | full_base | 9.1&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/5a/v3/_oX5uWZRR26WDLjmY8LVcA/full/update_full_base.zip) |
 | 5.1.0.150(SP15) | full_base | 9.1&nbsp;GB | [FirmwareFetcher](https://firmwarefetcher.ljlvink.top) | [update_full_base.zip](https://update.dbankcdn.com/download/data/pub_13/HWHOTA_hota_900_9/e4/v3/EK4L6QulTFmyVbmZb1G-_g/full/update_full_base.zip) |
